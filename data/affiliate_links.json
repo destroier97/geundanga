@@ -1,42 +1,563 @@
 {
-  "_guide": "여기에 발급받은 쿠팡 파트너스 단축 링크(https://link.coupang.com/...)를 붙여넣으면 HTML 수정 없이 자동 반영됩니다. 비워두면 기본 쿠팡 검색 링크로 안전하게 열립니다.",
-  "ck-harim-raw": "",
-  "ck-maniker-raw": "",
-  "ck-harim-orig": "",
-  "ck-masitdak-steam": "",
-  "ck-imdak-sausage": "",
-  "ck-masitdak-ball": "",
-  "vg-broccoli": "",
-  "vg-cabbage": "",
-  "vg-mixsalad": "",
-  "vg-tomato": "",
-  "vg-cucumber": "",
-  "vg-mixedfrozen": "",
-  "eg-xl30": "",
-  "eg-white": "",
-  "yg-kirkland": "",
-  "yg-hoodis": "",
-  "mt-dongwon-tuna": "",
-  "mt-beef-round": "",
-  "cb-quaker-oats": "",
-  "cb-brownrice": "",
-  "cb-sweetpotato": "",
-  "rtd-selex": "",
-  "rtd-hymune": "",
-  "hg-walkpad": "",
-  "hg-spinbike": "",
-  "hg-chindip": "",
-  "hg-dumbbell": "",
-  "hg-halfrack": "",
-  "hg-treadmill": "",
-  "hg-bench": "",
-  "hg-rower": "",
-  "hg-matset": "",
-  "nu-omega3": "",
-  "nu-creatine": "",
-  "nu-multivit": "",
-  "nu-magnesium": "",
-  "nu-mealbox": "",
-  "nu-proteinbar": "",
-  "nu-eaa": ""
+  "_note": "상품 ID별 플랫폼 제휴 링크 매핑 (coupang / naver / kurly / official). 값이 비어 있으면 브랜드+제품명+용량 기준 기본 검색 링크로 자동 연결됩니다.",
+  "cb-quaker-oats": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "cb-kellogg-oats": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "cb-mysung-rolled": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "cb-bobs-oats": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "cb-sweetpotato": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "cb-pum-sp": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "cb-sp-pack": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "cb-beniharuka": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "cb-brownrice": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "cb-hetban-multi": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "cb-ottogi-brown": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "cb-raw-brown": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "cb-ww-bread": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "cb-banana": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "cb-potato": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "ck-harim-raw": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "ck-maniker-raw": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "ck-harim-orig": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "ck-masitdak-steam": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "ck-imdak-sausage": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "ck-masitdak-ball": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "eg-xl30": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "eg-white": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "eg-smoked30": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "eg-baked30": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "mt-beef-round": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "mt-pork-tender": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "mt-beef-us": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "mt-beef-mince": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "mt-dongwon-tuna": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "mt-sajo-tuna": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "mt-salmon-fillet": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "mt-shrimp-frozen": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "yg-kirkland": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "yg-hoodis": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "yg-tofu-firm": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "yg-tofu-soft": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "rtd-selex": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "rtd-hymune": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "rtd-takefit": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "ft-almond-1kg": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "ft-walnut-1kg": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "ft-brazilnut": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "ft-macadamia": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "ft-pb-pure": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "ft-pb-skippy": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "ft-pb-maeile": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "ft-olive-kirkland": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "ft-olive-olio": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "ft-mct-sports": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "ft-avocado-frozen": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "ft-chiaseed": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "vg-cabbage": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "vg-mixsalad": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "vg-cabbage-cut": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "vg-kale-mix": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "vg-broccoli": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "vg-tomato": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "vg-cucumber": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "vg-celery": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "vg-asparagus": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "vg-mixedfrozen": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "vg-spinach-frozen": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "vg-psyllium-hwan": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "vg-psyllium-now": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "vg-chicory-inulin": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "sp-creatine-mypro": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "sp-creatine-now": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "sp-creatine-on": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "sp-whey-on": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "sp-whey-mypro": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "sp-whey-syntha": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "sp-multi-thor": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "sp-mag-now": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "sp-multi-centrum": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "sp-omega-sports": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "sp-msm-now": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "sp-omega-jarrow": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "sp-arg-now": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "sp-booster-c4": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "sp-arg-liquid": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "sp-fiber-lacto": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "sp-vitd-now": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "sp-lacto-denps": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "sn-bar-quest": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "sn-bar-dryou": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "sn-bar-mypro": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "sn-zero-coke": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "sn-zero-pepsi": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "sn-zero-konjac": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "sn-chip-harim": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "sn-jerky-masitdak": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "sn-jerky-imdak": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "sn-cookie-lenny": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "sn-cookie-quest": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "sn-yog-yoplait": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "hg-walkpad": {
+    "coupang": "",
+    "naver": "",
+    "official": ""
+  },
+  "hg-spinbike": {
+    "coupang": "",
+    "naver": "",
+    "official": ""
+  },
+  "hg-chindip": {
+    "coupang": "",
+    "naver": "",
+    "official": ""
+  },
+  "hg-dumbbell": {
+    "coupang": "",
+    "naver": "",
+    "official": ""
+  },
+  "hg-halfrack": {
+    "coupang": "",
+    "naver": "",
+    "official": ""
+  },
+  "hg-treadmill": {
+    "coupang": "",
+    "naver": "",
+    "official": ""
+  },
+  "hg-bench": {
+    "coupang": "",
+    "naver": "",
+    "official": ""
+  },
+  "hg-rower": {
+    "coupang": "",
+    "naver": "",
+    "official": ""
+  },
+  "hg-matset": {
+    "coupang": "",
+    "naver": "",
+    "official": ""
+  },
+  "nu-omega3": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "nu-creatine": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "nu-multivit": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "nu-magnesium": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "nu-mealbox": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "nu-proteinbar": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  },
+  "nu-eaa": {
+    "coupang": "",
+    "naver": "",
+    "kurly": ""
+  }
 }

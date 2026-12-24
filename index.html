@@ -4,14 +4,14 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="google-site-verification" content="Q1ACC0zWjE5L7xxQlJh0HZNPKEK7pN_4ZNEoRPAxoY0" />
-  <meta name="description" content="근단가 — 닭가슴살·신선 채소·계란·그릭요거트·참치·RTD 등 헬스 반복 구매 식료품의 단백질 10g당 가격, 100g당 가격, 식이섬유, 등급별(S·A·B급) 순위, 식단 시뮬레이터 및 건강·다이어트 계산기를 제공하는 무료 비교 디렉토리." />
-  <meta name="keywords" content="근단가, 헬스 식료품, 닭가슴살 단가, 단백질 10g당 가격, 브로콜리 가격, 탄단지 계산기, BMI 계산기, 식단 시뮬레이터" />
+  <meta name="description" content="근단가 — 닭가슴살·신선 채소·계란·영양제·홈짐 등 헬스 반복 구매 식료품의 단위 가격, 등급별(S·A·B급) 순위, 영양제 조합 추천 및 건강·다이어트 계산기를 제공하는 무료 비교 디렉토리." />
+  <meta name="keywords" content="근단가, 헬스 식료품, 닭가슴살 단가, 단백질 10g당 가격, 영양제 조합 추천, 크레아틴, 오메가3, 탄단지 계산기, BMI 계산기" />
   <meta name="robots" content="index, follow" />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="ko_KR" />
   <meta property="og:url" content="https://geundanga.netlify.app/" />
-  <meta property="og:title" content="근단가 — 헬스 식료품 단위 가격·영양성분 비교" />
-  <meta property="og:description" content="닭가슴살·야채·계란·그릭요거트 단위 가격과 S·A·B급 추천 원재료 순위, 하루 식비 시뮬레이터까지 한눈에 비교하세요." />
+  <meta property="og:title" content="근단가 — 헬스 식료품·영양제·홈짐 단위 가격 비교" />
+  <meta property="og:description" content="닭가슴살·야채·영양제 단위 가격과 S·A·B급 추천 원재료 순위, 목적별 영양제 조합 추천까지 한눈에 비교하세요." />
   <link rel="canonical" href="https://geundanga.netlify.app/" />
   <title>근단가 — 헬스 식료품 단위 가격·영양성분 비교 디렉토리</title>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
@@ -20,23 +20,42 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/variable/pretendardvariable.css" />
   <style>
     :root {
-      --bg: #f8fafc;
+      --bg: #f4f8ff;
       --surface: #ffffff;
-      --text: #0f172a;
-      --muted: #64748b;
-      --border: #e2e8f0;
-      --brand: #16a34a;
-      --brand-dark: #15803d;
-      --accent: #2563eb;
+      --text: #0b1630;
+      --muted: #5a6b89;
+      --border: #dce6f7;
+      --brand: #1d63f0;
+      --brand-dark: #154cc2;
+      --accent: #3485ff;
     }
     html, body {
-      font-family: "Pretendard Variable", "Pretendard", -apple-system, BlinkMacSystemFont, "Inter", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+      font-family: "Helvetica Neue", Helvetica, "Pretendard Variable", Pretendard, "Apple SD Gothic Neo", "Noto Sans KR", Arial, sans-serif;
       background-color: var(--bg);
       color: var(--text);
       -webkit-font-smoothing: antialiased;
     }
+    /* Helvetica / Neo-Grotesque Swiss Typography */
+    h1, h2, .hero-display, #logoHomeBtn h1 {
+      font-family: "Helvetica Neue", Helvetica, "Pretendard Variable", Pretendard, "Apple SD Gothic Neo", "Noto Sans KR", Arial, sans-serif;
+      letter-spacing: -0.04em;
+    }
+    #heroCarousel h2 {
+      font-weight: 900;
+      letter-spacing: -0.045em;
+      line-height: 1.06;
+    }
+    #logoHomeBtn h1 {
+      font-weight: 900;
+      letter-spacing: -0.04em;
+    }
+    h3, h4 {
+      letter-spacing: -0.025em;
+    }
     .tabular-nums {
+      font-family: "Helvetica Neue", Helvetica, "Pretendard Variable", Pretendard, Arial, sans-serif;
       font-variant-numeric: tabular-nums;
+      letter-spacing: -0.02em;
     }
     .no-scrollbar::-webkit-scrollbar {
       display: none;
@@ -101,7 +120,7 @@
       width: 100%;
       height: 6px;
       border-radius: 9999px;
-      background: linear-gradient(to right, #16a34a 0%, #16a34a var(--pct, 50%), #e2e8f0 var(--pct, 50%), #e2e8f0 100%);
+      background: linear-gradient(to right, #1d63f0 0%, #1d63f0 var(--pct, 50%), #dbe6f7 var(--pct, 50%), #dbe6f7 100%);
       outline: none;
       cursor: pointer;
       transition: background 0.12s ease;
@@ -119,7 +138,7 @@
       height: 18px;
       border-radius: 9999px;
       background: #ffffff;
-      border: 2.5px solid #16a34a;
+      border: 2.5px solid #1d63f0;
       box-shadow: 0 2px 6px rgba(15, 23, 42, 0.18);
       transition: transform 0.15s ease, box-shadow 0.15s ease;
     }
@@ -138,7 +157,7 @@
       height: 18px;
       border-radius: 9999px;
       background: #ffffff;
-      border: 2.5px solid #16a34a;
+      border: 2.5px solid #1d63f0;
       box-shadow: 0 2px 6px rgba(15, 23, 42, 0.18);
     }
     .card-lift {
@@ -149,192 +168,406 @@
       box-shadow: 0 10px 24px -10px rgba(15, 23, 42, 0.12);
       border-color: #cbd5e1;
     }
+    .hero-cobalt {
+      background: linear-gradient(135deg, #1654d8 0%, #1d63f0 45%, #3485ff 100%);
+      box-shadow: 0 24px 60px -24px rgba(29, 99, 240, 0.55);
+    }
+    .hero-cobalt-alt1 {
+      background: linear-gradient(135deg, #0f3fb5 0%, #1d63f0 50%, #2f7eff 100%);
+    }
+    .hero-cobalt-alt2 {
+      background: linear-gradient(135deg, #1549c7 0%, #226bff 52%, #4792ff 100%);
+    }
+    .hero-cobalt-alt3 {
+      background: linear-gradient(135deg, #123e9e 0%, #1d63f0 48%, #3a8aff 100%);
+    }
+    .hero-ring {
+      position: relative;
+      width: 248px;
+      height: 248px;
+      border-radius: 9999px;
+      border: 1.5px solid rgba(255, 255, 255, 0.65);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .hero-ring::before {
+      content: "";
+      position: absolute;
+      inset: -16px;
+      border-radius: 9999px;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      pointer-events: none;
+    }
+    @media (max-width: 639px) {
+      .hero-ring {
+        width: 196px;
+        height: 196px;
+      }
+      .hero-ring::before {
+        inset: -11px;
+      }
+    }
+    .hero-float-card {
+      transform: rotate(-4deg);
+      box-shadow: 0 28px 50px -12px rgba(9, 29, 82, 0.5), 0 8px 18px -6px rgba(9, 29, 82, 0.35);
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+    }
+    .hero-float-card-r {
+      transform: rotate(3.5deg);
+      box-shadow: 0 28px 50px -12px rgba(9, 29, 82, 0.5), 0 8px 18px -6px rgba(9, 29, 82, 0.35);
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+    }
+    #heroCarousel:hover .hero-float-card,
+    #heroCarousel:hover .hero-float-card-r {
+      transform: rotate(0deg) translateY(-4px);
+      box-shadow: 0 34px 60px -12px rgba(9, 29, 82, 0.55);
+    }
+    .svc-tab-active {
+      color: #1d63f0 !important;
+      background-color: #edf3ff;
+      border-bottom-color: #1d63f0 !important;
+      font-weight: 800 !important;
+    }
+    .tab-active {
+      background-color: #1d63f0 !important;
+      color: #ffffff !important;
+      border-color: #1d63f0 !important;
+      box-shadow: 0 4px 12px rgba(29, 99, 240, 0.25) !important;
+    }
+    .chip-active {
+      background-color: #1d63f0 !important;
+      color: #ffffff !important;
+      border-color: #1d63f0 !important;
+    }
+    .tier-tab-active {
+      background-color: #1d63f0 !important;
+      color: #ffffff !important;
+      border-color: #1d63f0 !important;
+    }
+    .card-lift {
+      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+    }
+    .card-lift:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 28px -12px rgba(29, 99, 240, 0.18);
+      border-color: #bfd4ff;
+    }
+    /* Gentle Monster Minimal Active Tab + Imweb Responsive Overflow Guard */
+    html, body { overflow-x: hidden; }
+    .svc-tab-active {
+      color: #0b1630 !important;
+      background-color: transparent !important;
+      border-bottom-color: #0b1630 !important;
+      font-weight: 800 !important;
+    }
   </style>
 </head>
 <body class="min-h-screen flex flex-col">
 
   <!-- Top API Reference Banner -->
-  <div class="bg-slate-900 text-slate-200 text-xs">
-    <div class="max-w-7xl mx-auto px-4 py-2 flex flex-wrap items-center justify-between gap-2">
-      <div class="flex items-center gap-2">
-        <span class="inline-flex items-center px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-300 font-medium">MVP</span>
-        <span>표시 가격은 <strong>참고 기준가 · 실가격 API 연동 전 예시</strong>입니다 (2026년 12월 기준 · 다나와/공식몰/일반 시중가 참고).</span>
+  <div class="bg-[#0b1630] text-slate-200 text-[11px] sm:text-xs">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2 min-w-0">
+        <span class="inline-flex items-center px-1.5 py-0.5 rounded bg-white/15 text-white font-bold tracking-wider text-[10px] shrink-0">MVP</span>
+        <span class="truncate sm:whitespace-normal">표시 가격은 <strong>참고 기준가 · 실가격 API 연동 전 예시</strong>입니다 (2026년 12월 기준).</span>
       </div>
-      <button id="topPartnerBtn" type="button" class="text-emerald-300 hover:text-emerald-200 underline underline-offset-2 font-medium shrink-0">브랜드 입점 · 센터 제휴 문의</button>
+      <span class="hidden md:inline text-[11px] text-slate-400">쿠팡 · 네이버쇼핑 · 마켓컬리 최저가 자동 비교</span>
     </div>
   </div>
 
-  <!-- Sticky Header -->
-  <header class="sticky top-0 z-30 bg-white/95 backdrop-blur border-b border-slate-200">
-    <div class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
-      <div class="flex items-center gap-2.5 min-w-0">
-        <div class="w-9 h-9 rounded-xl bg-emerald-600 text-white flex items-center justify-center shrink-0 shadow-sm">
-          <i data-lucide="shopping-basket" class="w-5 h-5"></i>
-        </div>
-        <div class="min-w-0">
-          <div class="flex items-center gap-2">
-            <h1 class="text-lg font-extrabold tracking-tight text-slate-900 leading-none">근단가</h1>
-            <span class="hidden sm:inline-block text-[11px] font-semibold px-2 py-0.5 rounded-full bg-slate-100 text-slate-600">헬스장바구니</span>
-          </div>
-          <p class="text-[11px] text-slate-500 truncate mt-0.5">반복 구매 헬스 식료품 · 채소 · 닭가슴살 단위 가격 비교</p>
-        </div>
+  <!-- Gentle Monster Inspired Minimal 3-Column Centered-Logo Header -->
+  <header class="sticky top-0 z-30 bg-white/95 backdrop-blur-md border-b border-[#e5ecf8]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-[72px] sm:h-[84px] grid grid-cols-[1fr_auto_1fr] items-center gap-2">
+      <!-- Left: Minimal Home Button -->
+      <div class="justify-self-start flex items-center gap-2">
+        <button id="navHomeBtn" type="button" class="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-2 rounded-lg text-xs sm:text-[13px] font-bold text-[#0b1630] hover:text-[#1d63f0] hover:bg-[#f4f8ff] transition">
+          <i data-lucide="home" class="w-4 h-4"></i>
+          <span>홈</span>
+        </button>
+        <button id="openCartBtn" type="button" title="장바구니 시뮬레이터" class="hidden lg:inline-flex items-center gap-1.5 px-2.5 py-2 rounded-lg text-[13px] font-semibold text-slate-600 hover:text-[#0b1630] hover:bg-[#f4f8ff] transition">
+          <i data-lucide="shopping-cart" class="w-4 h-4"></i>
+          <span>장바구니</span>
+          <span id="cartCountBadge" class="inline-flex items-center justify-center min-w-[18px] h-[18px] px-1 rounded-full bg-[#1d63f0] text-white text-[10px] font-bold tabular-nums">0</span>
+        </button>
       </div>
 
-      <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
-        <button id="openSavedBtn" type="button" class="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-2 rounded-lg text-xs sm:text-sm font-semibold bg-rose-50 hover:bg-rose-100 text-rose-700 border border-rose-200 transition">
+      <!-- Center: Iconic Minimal Wordmark Logo -->
+      <button id="logoHomeBtn" type="button" class="justify-self-center inline-flex items-center gap-2 sm:gap-2.5 group focus:outline-none">
+        <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 sm:w-7 sm:h-7 shrink-0 text-[#0b1630] group-hover:text-[#1d63f0] transition-colors" aria-hidden="true">
+          <circle cx="18" cy="18" r="15.5" stroke="currentColor" stroke-width="2" />
+          <path d="M10.5 22.5L16 17L20 20L25.5 13" stroke="#1d63f0" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M21.5 13H25.5V17" stroke="#1d63f0" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+        <div class="flex flex-col items-center leading-none">
+          <h1 class="text-[22px] sm:text-[30px] font-black tracking-[-0.045em] text-[#0b1630] group-hover:text-[#1d63f0] transition-colors leading-none">근단가</h1>
+          <span class="hidden sm:block text-[9px] font-bold tracking-[0.26em] text-slate-400 uppercase mt-1">GEUNDANGA</span>
+        </div>
+      </button>
+
+      <!-- Right: Minimal Utility Actions -->
+      <div class="justify-self-end flex items-center gap-1 sm:gap-2">
+        <button id="openCalcBtn" type="button" title="단가 계산기" class="hidden md:inline-flex items-center gap-1 px-2.5 py-2 rounded-lg text-[13px] font-semibold text-slate-600 hover:text-[#0b1630] hover:bg-[#f4f8ff] transition">
+          <i data-lucide="calculator" class="w-4 h-4"></i>
+          <span class="hidden xl:inline">단가 계산기</span>
+        </button>
+        <button id="openSavedBtn" type="button" class="inline-flex items-center gap-1 px-2 sm:px-2.5 py-2 rounded-lg text-xs sm:text-[13px] font-semibold text-[#0b1630] hover:text-[#1d63f0] hover:bg-[#f4f8ff] transition">
           <i data-lucide="heart" class="w-4 h-4"></i>
-          <span class="hidden md:inline">내 알림·관심</span>
-          <span id="savedCountBadge" class="inline-flex items-center justify-center min-w-[18px] h-[18px] px-1 rounded-full bg-rose-600 text-white text-[10px] font-bold tabular-nums">0</span>
+          <span class="hidden sm:inline">알림·관심</span>
+          <span id="savedCountBadge" class="inline-flex items-center justify-center min-w-[17px] h-[17px] px-1 rounded-full bg-[#0b1630] text-white text-[10px] font-bold tabular-nums">0</span>
         </button>
-        <button id="openCalcBtn" type="button" class="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-2 rounded-lg text-xs sm:text-sm font-semibold bg-slate-100 hover:bg-slate-200 text-slate-800 transition">
-          <i data-lucide="calculator" class="w-4 h-4 text-blue-600"></i>
-          <span>단가 계산기</span>
-        </button>
-        <button id="openCartBtn" type="button" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg text-xs sm:text-sm font-semibold bg-emerald-600 hover:bg-emerald-700 text-white transition shadow-sm">
-          <i data-lucide="shopping-cart" class="w-4 h-4"></i>
-          <span class="hidden sm:inline">장바구니 시뮬레이터</span>
-          <span class="sm:hidden">식단</span>
-          <span id="cartCountBadge" class="ml-0.5 inline-flex items-center justify-center min-w-[18px] h-[18px] px-1 rounded-full bg-white text-emerald-700 text-[11px] font-bold tabular-nums">0</span>
+        <button id="topPartnerBtn" type="button" class="inline-flex items-center gap-1 px-2 sm:px-2.5 py-2 rounded-lg text-xs sm:text-[13px] font-semibold text-slate-600 hover:text-[#0b1630] hover:bg-[#f4f8ff] transition shrink-0">
+          <span class="hidden sm:inline">제휴 문의</span>
+          <i data-lucide="mail" class="w-4 h-4 sm:hidden"></i>
         </button>
       </div>
     </div>
 
-    <!-- Main 4-Service Switcher -->
-    <div class="border-t border-slate-100 bg-white">
-      <div class="max-w-7xl mx-auto px-4 flex items-center gap-4 sm:gap-6 overflow-x-auto no-scrollbar">
-        <button type="button" data-service="grocery" class="svc-tab svc-tab-active shrink-0 py-2.5 text-xs sm:text-sm text-slate-500 hover:text-slate-900 border-b-2 border-transparent transition inline-flex items-center gap-1.5">
-          <i data-lucide="shopping-basket" class="w-3.5 h-3.5"></i>
+    <!-- Centered Minimal Main 6-Service Navigation -->
+    <nav class="border-t border-[#eef2f9] bg-white" aria-label="주요 서비스 메뉴">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-start sm:justify-center gap-5 sm:gap-8 overflow-x-auto no-scrollbar">
+        <button type="button" data-service="grocery" class="svc-tab svc-tab-active shrink-0 py-3 sm:py-3.5 text-[13px] sm:text-sm text-slate-500 hover:text-[#0b1630] border-b-2 border-transparent transition whitespace-nowrap">
           식료품 단가 비교
         </button>
-        <button type="button" data-service="homegym" class="svc-tab shrink-0 py-2.5 text-xs sm:text-sm font-medium text-slate-500 hover:text-slate-900 border-b-2 border-transparent transition inline-flex items-center gap-1.5">
-          <i data-lucide="dumbbell" class="w-3.5 h-3.5"></i>
+        <button type="button" data-service="stacks" class="svc-tab shrink-0 py-3 sm:py-3.5 text-[13px] sm:text-sm font-medium text-slate-500 hover:text-[#0b1630] border-b-2 border-transparent transition whitespace-nowrap">
+          영양제 조합 추천
+        </button>
+        <button type="button" data-service="homegym" class="svc-tab shrink-0 py-3 sm:py-3.5 text-[13px] sm:text-sm font-medium text-slate-500 hover:text-[#0b1630] border-b-2 border-transparent transition whitespace-nowrap">
           홈짐·운동기구 비교
-          <span class="hidden sm:inline text-[10px] px-1.5 py-0.5 rounded bg-blue-50 text-blue-700 font-bold">고단가</span>
         </button>
-        <button type="button" data-service="gympt" class="svc-tab shrink-0 py-2.5 text-xs sm:text-sm font-medium text-slate-500 hover:text-slate-900 border-b-2 border-transparent transition inline-flex items-center gap-1.5">
-          <i data-lucide="map-pin" class="w-3.5 h-3.5"></i>
+        <button type="button" data-service="gympt" class="svc-tab shrink-0 py-3 sm:py-3.5 text-[13px] sm:text-sm font-medium text-slate-500 hover:text-[#0b1630] border-b-2 border-transparent transition whitespace-nowrap">
           헬스장·PT 가격 비교
-          <span class="hidden sm:inline text-[10px] px-1.5 py-0.5 rounded bg-amber-50 text-amber-700 font-bold">상담</span>
         </button>
-        <button type="button" data-service="nutrition" class="svc-tab shrink-0 py-2.5 text-xs sm:text-sm font-medium text-slate-500 hover:text-slate-900 border-b-2 border-transparent transition inline-flex items-center gap-1.5">
-          <i data-lucide="pill" class="w-3.5 h-3.5"></i>
+        <button type="button" data-service="nutrition" class="svc-tab shrink-0 py-3 sm:py-3.5 text-[13px] sm:text-sm font-medium text-slate-500 hover:text-[#0b1630] border-b-2 border-transparent transition whitespace-nowrap">
           고효율 영양·구독
-          <span class="hidden sm:inline text-[10px] px-1.5 py-0.5 rounded bg-emerald-50 text-emerald-700 font-bold">정기</span>
         </button>
-        <button type="button" data-service="healthcalc" class="svc-tab shrink-0 py-2.5 text-xs sm:text-sm font-medium text-slate-500 hover:text-slate-900 border-b-2 border-transparent transition inline-flex items-center gap-1.5">
-          <i data-lucide="heart-pulse" class="w-3.5 h-3.5"></i>
+        <button type="button" data-service="healthcalc" class="svc-tab shrink-0 py-3 sm:py-3.5 text-[13px] sm:text-sm font-medium text-slate-500 hover:text-[#0b1630] border-b-2 border-transparent transition whitespace-nowrap">
           건강·다이어트 계산기
-          <span class="hidden sm:inline text-[10px] px-1.5 py-0.5 rounded bg-rose-50 text-rose-700 font-bold">BMI·탄단지</span>
         </button>
       </div>
-    </div>
+    </nav>
 
     <!-- Category Tabs (Grocery Only) -->
-    <div id="groceryCategoryBar" class="max-w-7xl mx-auto px-4 pt-2 pb-2.5 border-t border-slate-100">
-      <div id="categoryTabs" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5">
-        <!-- Rendered by JS -->
+    <div id="groceryCategoryBar" class="border-t border-[#eef2f9] bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-2.5 pb-2.5">
+        <div id="categoryTabs" class="flex items-center justify-start sm:justify-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5">
+          <!-- Rendered by JS -->
+        </div>
+        <div id="suppSubTabs" class="hidden flex items-center justify-start sm:justify-center gap-1.5 overflow-x-auto no-scrollbar pt-2 mt-2 border-t border-[#eef2f9]">
+          <span class="text-[11px] font-bold text-[#1d63f0] mr-1 shrink-0">세부 분류</span>
+          <button type="button" data-supp-sub="전체" class="supp-sub-chip chip-active shrink-0 px-2.5 py-1 rounded-full text-[11px] font-semibold border border-slate-200 transition">전체</button>
+          <button type="button" data-supp-sub="크레아틴" class="supp-sub-chip shrink-0 px-2.5 py-1 rounded-full text-[11px] font-semibold border border-slate-200 bg-white text-slate-600 hover:bg-slate-50 transition">크레아틴</button>
+          <button type="button" data-supp-sub="종합비타민·미네랄" class="supp-sub-chip shrink-0 px-2.5 py-1 rounded-full text-[11px] font-semibold border border-slate-200 bg-white text-slate-600 hover:bg-slate-50 transition">종합비타민·미네랄</button>
+          <button type="button" data-supp-sub="오메가3·관절" class="supp-sub-chip shrink-0 px-2.5 py-1 rounded-full text-[11px] font-semibold border border-slate-200 bg-white text-slate-600 hover:bg-slate-50 transition">오메가3·관절</button>
+          <button type="button" data-supp-sub="단백질 파우더" class="supp-sub-chip shrink-0 px-2.5 py-1 rounded-full text-[11px] font-semibold border border-slate-200 bg-white text-slate-600 hover:bg-slate-50 transition">단백질 파우더</button>
+          <button type="button" data-supp-sub="부스터·아르기닌" class="supp-sub-chip shrink-0 px-2.5 py-1 rounded-full text-[11px] font-semibold border border-slate-200 bg-white text-slate-600 hover:bg-slate-50 transition">부스터·아르기닌</button>
+        </div>
       </div>
     </div>
   </header>
 
   <!-- Main Content -->
-  <main class="flex-1 max-w-7xl w-full mx-auto px-4 py-5 space-y-5">
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8 space-y-6 sm:space-y-8">
 
     <!-- SERVICE 1: Grocery Unit Price View -->
     <div id="groceryView" class="space-y-5">
 
-    <!-- Hero Highlight Carousel Slider -->
-    <section id="heroCarousel" class="relative overflow-hidden rounded-2xl border border-slate-200/80 shadow-sm bg-slate-900 select-none">
+    <!-- Hero Highlight Carousel Slider (Vivid Cobalt Blue Redesign) -->
+    <section id="heroCarousel" class="relative overflow-hidden rounded-3xl hero-cobalt select-none border border-blue-400/30">
+      <!-- Decorative background subtle ring -->
+      <div class="pointer-events-none absolute -top-24 -right-24 w-72 h-72 rounded-full border border-white/15"></div>
+      <div class="pointer-events-none absolute -bottom-28 -left-20 w-64 h-64 rounded-full border border-white/10"></div>
+
       <div id="heroTrack" class="flex transition-transform duration-500 ease-out" style="transform: translateX(0%);">
         <!-- Slide 1 -->
-        <div class="w-full shrink-0 bg-gradient-to-r from-emerald-700 via-emerald-600 to-teal-600 text-white px-5 pt-5 pb-9 sm:px-14 sm:pt-6 sm:pb-10 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-          <div class="space-y-1.5 max-w-xl">
-            <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-white/15 backdrop-blur text-[11px] font-bold">
-              <span>🏆 오늘의 S급 원재료</span>
+        <div class="w-full shrink-0 hero-cobalt text-white px-6 pt-8 pb-12 sm:px-14 sm:py-12 md:px-16 md:py-14 flex flex-col md:flex-row md:items-center justify-between gap-8">
+          <div class="space-y-4 max-w-xl z-10">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/15 backdrop-blur-sm border border-white/30 text-[11px] sm:text-xs font-extrabold tracking-wider uppercase">
+              <span class="w-2 h-2 rounded-full bg-white animate-pulse"></span>
+              <span>TODAY'S S-TIER PICKS</span>
             </div>
-            <h2 class="text-lg sm:text-2xl font-extrabold tracking-tight leading-snug">단백질 10g당 410원대,<br class="hidden sm:inline" /> 가성비 최강 원재료 TOP 3</h2>
-            <p class="text-xs sm:text-sm text-emerald-50/90">냉동 생닭가슴살부터 양배추·브로콜리까지 실데이터 기준으로 자동 선별했습니다.</p>
+            <h2 class="text-3xl sm:text-4xl lg:text-[48px] font-black tracking-tight leading-[1.08]">
+              오늘의 S급<br />단백질 가성비 TOP
+            </h2>
+            <p class="text-sm sm:text-base text-blue-50/95 font-medium leading-relaxed max-w-md">
+              냉동 생닭가슴살부터 양배추·브로콜리·영양제까지.<br class="hidden sm:inline" />
+              실데이터 단위 가격 기준으로 10g당 최저 원재료를 선별했습니다.
+            </p>
+            <div class="pt-1 flex flex-wrap items-center gap-3">
+              <button type="button" data-slide-action="tier" class="slide-cta shrink-0 px-6 py-3 rounded-2xl bg-white text-[#1d63f0] hover:bg-blue-50 text-sm font-black shadow-[0_12px_28px_-8px_rgba(9,29,82,0.45)] transition inline-flex items-center justify-center gap-2">
+                등급별 순위 보기
+                <i data-lucide="arrow-down" class="w-4 h-4"></i>
+              </button>
+              <span class="text-xs text-white/80 font-semibold">참고 기준가 · 51개 품목 실시간 비교</span>
+            </div>
           </div>
-          <button type="button" data-slide-action="tier" class="slide-cta shrink-0 px-4 py-2.5 rounded-xl bg-white text-emerald-800 hover:bg-emerald-50 text-xs sm:text-sm font-extrabold shadow-sm transition inline-flex items-center justify-center gap-1.5">
-            등급별 순위 보기
-            <i data-lucide="arrow-down" class="w-4 h-4"></i>
-          </button>
+
+          <!-- Right Circle Ring + Floating 3D Card -->
+          <div class="flex items-center justify-center md:pr-4 z-10">
+            <div class="hero-ring">
+              <div class="hero-float-card bg-[#0d46c4] border border-white/35 text-white rounded-2xl p-5 w-[186px] sm:w-[214px] backdrop-blur-sm">
+                <div class="flex items-center justify-between text-[10px] font-bold uppercase tracking-widest text-blue-100">
+                  <span>S-TIER NO.1</span>
+                  <span class="px-1.5 py-0.5 rounded bg-white/20 text-white">BEST</span>
+                </div>
+                <div class="mt-3 text-xs text-blue-100 font-semibold">단백질 10g당</div>
+                <div class="text-3xl sm:text-4xl font-black tracking-tight tabular-nums leading-none mt-0.5">₩410<span class="text-base font-bold opacity-85">대</span></div>
+                <div class="mt-3 pt-2.5 border-t border-white/20 text-[11px] font-semibold text-white/95 leading-snug">
+                  냉동 생닭가슴살 · 양배추<br />· 특란 원재료 순위
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
 
         <!-- Slide 2 -->
-        <div class="w-full shrink-0 bg-gradient-to-r from-slate-900 via-slate-800 to-blue-900 text-white px-5 pt-5 pb-9 sm:px-14 sm:pt-6 sm:pb-10 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-          <div class="space-y-1.5 max-w-xl">
-            <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-blue-500/25 text-blue-200 text-[11px] font-bold">
-              <span>🛒 초가성비 식단 프리셋</span>
+        <div class="w-full shrink-0 hero-cobalt-alt1 text-white px-6 pt-8 pb-12 sm:px-14 sm:py-12 md:px-16 md:py-14 flex flex-col md:flex-row md:items-center justify-between gap-8">
+          <div class="space-y-4 max-w-xl z-10">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/15 backdrop-blur-sm border border-white/30 text-[11px] sm:text-xs font-extrabold tracking-wider uppercase">
+              <span>SMART MEAL PRESET</span>
             </div>
-            <h2 class="text-lg sm:text-2xl font-extrabold tracking-tight leading-snug">하루 단백질 120g,<br class="hidden sm:inline" /> 최소 식비 조합을 바로 시뮬레이션</h2>
-            <p class="text-xs sm:text-sm text-slate-300">원클릭 프리셋으로 하루·월 예상 식비와 탄단지 균형을 1초 만에 확인하세요.</p>
+            <h2 class="text-3xl sm:text-4xl lg:text-[48px] font-black tracking-tight leading-[1.08]">
+              하루 단백질 120g<br />최소 식비 조합
+            </h2>
+            <p class="text-sm sm:text-base text-blue-50/95 font-medium leading-relaxed max-w-md">
+              원클릭 프리셋으로 하루·월 예상 식비와 탄단지 균형을<br class="hidden sm:inline" />
+              1초 만에 시뮬레이션하고 장바구니에 바로 담아보세요.
+            </p>
+            <div class="pt-1 flex flex-wrap items-center gap-3">
+              <button type="button" data-slide-action="cart" class="slide-cta shrink-0 px-6 py-3 rounded-2xl bg-white text-[#1d63f0] hover:bg-blue-50 text-sm font-black shadow-[0_12px_28px_-8px_rgba(9,29,82,0.45)] transition inline-flex items-center justify-center gap-2">
+                시뮬레이터 열기
+                <i data-lucide="shopping-cart" class="w-4 h-4"></i>
+              </button>
+              <span class="text-xs text-white/80 font-semibold">다이어트 · 유지 · 벌크업 프리셋</span>
+            </div>
           </div>
-          <button type="button" data-slide-action="cart" class="slide-cta shrink-0 px-4 py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-white text-xs sm:text-sm font-extrabold shadow-sm transition inline-flex items-center justify-center gap-1.5">
-            시뮬레이터 열기
-            <i data-lucide="shopping-cart" class="w-4 h-4"></i>
-          </button>
+
+          <div class="flex items-center justify-center md:pr-4 z-10">
+            <div class="hero-ring">
+              <div class="hero-float-card-r bg-white text-[#0b1630] border border-white rounded-2xl p-5 w-[186px] sm:w-[214px]">
+                <div class="flex items-center justify-between text-[10px] font-extrabold uppercase tracking-widest text-[#1d63f0]">
+                  <span>DAILY PLAN</span>
+                  <span class="px-1.5 py-0.5 rounded bg-[#edf3ff] text-[#1d63f0]">120g</span>
+                </div>
+                <div class="mt-3 text-xs text-slate-500 font-semibold">하루 식비 추정</div>
+                <div class="text-3xl sm:text-[34px] font-black tracking-tight tabular-nums leading-none mt-0.5 text-[#1d63f0]">₩4,900<span class="text-sm font-bold text-slate-400">~</span></div>
+                <div class="mt-3 pt-2.5 border-t border-slate-100 flex items-center justify-between text-[11px] font-bold text-slate-700">
+                  <span>탄·단·지 균형</span>
+                  <span class="text-[#1d63f0]">자동 계산</span>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
 
         <!-- Slide 3 -->
-        <div class="w-full shrink-0 bg-gradient-to-r from-blue-700 via-indigo-700 to-slate-900 text-white px-5 pt-5 pb-9 sm:px-14 sm:pt-6 sm:pb-10 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-          <div class="space-y-1.5 max-w-xl">
-            <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-white/15 text-blue-100 text-[11px] font-bold">
-              <span>🏠 홈짐 공간·소음 기획전</span>
+        <div class="w-full shrink-0 hero-cobalt-alt2 text-white px-6 pt-8 pb-12 sm:px-14 sm:py-12 md:px-16 md:py-14 flex flex-col md:flex-row md:items-center justify-between gap-8">
+          <div class="space-y-4 max-w-xl z-10">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/15 backdrop-blur-sm border border-white/30 text-[11px] sm:text-xs font-extrabold tracking-wider uppercase">
+              <span>HOME GYM EDIT</span>
             </div>
-            <h2 class="text-lg sm:text-2xl font-extrabold tracking-tight leading-snug">층간소음 걱정 없는<br class="hidden sm:inline" /> 접이식·저소음 홈짐 기구 비교</h2>
-            <p class="text-xs sm:text-sm text-blue-100/90">설치 가로폭(cm)과 1년 기준 월 체감가까지 슬라이더로 쉽게 추려보세요.</p>
+            <h2 class="text-3xl sm:text-4xl lg:text-[48px] font-black tracking-tight leading-[1.08]">
+              층간소음 걱정 없는<br />저소음 홈짐 BEST
+            </h2>
+            <p class="text-sm sm:text-base text-blue-50/95 font-medium leading-relaxed max-w-md">
+              접이식 워킹패드부터 실내자전거·치닝디핑까지.<br class="hidden sm:inline" />
+              설치 가로폭(cm)과 1년 기준 월 체감가로 쉽게 골라보세요.
+            </p>
+            <div class="pt-1 flex flex-wrap items-center gap-3">
+              <button type="button" data-slide-action="homegym" class="slide-cta shrink-0 px-6 py-3 rounded-2xl bg-white text-[#1d63f0] hover:bg-blue-50 text-sm font-black shadow-[0_12px_28px_-8px_rgba(9,29,82,0.45)] transition inline-flex items-center justify-center gap-2">
+                저소음 기구 보기
+                <i data-lucide="dumbbell" class="w-4 h-4"></i>
+              </button>
+              <span class="text-xs text-white/80 font-semibold">대표 가정용 운동기구 9종 비교</span>
+            </div>
           </div>
-          <button type="button" data-slide-action="homegym" class="slide-cta shrink-0 px-4 py-2.5 rounded-xl bg-white text-indigo-800 hover:bg-indigo-50 text-xs sm:text-sm font-extrabold shadow-sm transition inline-flex items-center justify-center gap-1.5">
-            저소음 기구 보기
-            <i data-lucide="dumbbell" class="w-4 h-4"></i>
-          </button>
+
+          <div class="flex items-center justify-center md:pr-4 z-10">
+            <div class="hero-ring">
+              <div class="hero-float-card bg-[#0d46c4] border border-white/35 text-white rounded-2xl p-5 w-[186px] sm:w-[214px]">
+                <div class="flex items-center justify-between text-[10px] font-bold uppercase tracking-widest text-blue-100">
+                  <span>QUIET FIT</span>
+                  <span class="px-1.5 py-0.5 rounded bg-white/20 text-white">LOW dB</span>
+                </div>
+                <div class="mt-3 text-xs text-blue-100 font-semibold">홈짐 기구 라인업</div>
+                <div class="text-3xl sm:text-4xl font-black tracking-tight tabular-nums leading-none mt-0.5">TOP 9</div>
+                <div class="mt-3 pt-2.5 border-t border-white/20 text-[11px] font-semibold text-white/95 leading-snug">
+                  가로폭(cm) · 1년 체감가<br />슬라이더 즉시 필터링
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
 
         <!-- Slide 4 -->
-        <div class="w-full shrink-0 bg-gradient-to-r from-rose-600 via-pink-600 to-amber-500 text-white px-5 pt-5 pb-9 sm:px-14 sm:pt-6 sm:pb-10 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-          <div class="space-y-1.5 max-w-xl">
-            <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-white/20 text-white text-[11px] font-bold">
-              <span>❤️ 건강·다이어트 계산기</span>
+        <div class="w-full shrink-0 hero-cobalt-alt3 text-white px-6 pt-8 pb-12 sm:px-14 sm:py-12 md:px-16 md:py-14 flex flex-col md:flex-row md:items-center justify-between gap-8">
+          <div class="space-y-4 max-w-xl z-10">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/15 backdrop-blur-sm border border-white/30 text-[11px] sm:text-xs font-extrabold tracking-wider uppercase">
+              <span>HEALTH CALCULATOR</span>
             </div>
-            <h2 class="text-lg sm:text-2xl font-extrabold tracking-tight leading-snug">내 몸에 맞는 최소 칼로리와<br class="hidden sm:inline" /> 목표 탄단지를 10초 만에 계산</h2>
-            <p class="text-xs sm:text-sm text-rose-50">대한비만학회 BMI 기준부터 1RM 추정치까지 계산하고 식단에 바로 적용하세요.</p>
+            <h2 class="text-3xl sm:text-4xl lg:text-[48px] font-black tracking-tight leading-[1.08]">
+              다이어트 최소 kcal<br />내 몸 맞춤 계산기
+            </h2>
+            <p class="text-sm sm:text-base text-blue-50/95 font-medium leading-relaxed max-w-md">
+              대한비만학회 BMI 기준부터 BMR·TDEE·목표 탄단지와<br class="hidden sm:inline" />
+              1RM 추정치까지 입력 즉시 계산하고 식단에 적용하세요.
+            </p>
+            <div class="pt-1 flex flex-wrap items-center gap-3">
+              <button type="button" data-slide-action="healthcalc" class="slide-cta shrink-0 px-6 py-3 rounded-2xl bg-white text-[#1d63f0] hover:bg-blue-50 text-sm font-black shadow-[0_12px_28px_-8px_rgba(9,29,82,0.45)] transition inline-flex items-center justify-center gap-2">
+                계산기 바로가기
+                <i data-lucide="heart-pulse" class="w-4 h-4"></i>
+              </button>
+              <span class="text-xs text-white/80 font-semibold">BMI · BMR · TDEE · 1RM 통합</span>
+            </div>
           </div>
-          <button type="button" data-slide-action="healthcalc" class="slide-cta shrink-0 px-4 py-2.5 rounded-xl bg-white text-rose-700 hover:bg-rose-50 text-xs sm:text-sm font-extrabold shadow-sm transition inline-flex items-center justify-center gap-1.5">
-            계산기 바로가기
-            <i data-lucide="heart-pulse" class="w-4 h-4"></i>
-          </button>
+
+          <div class="flex items-center justify-center md:pr-4 z-10">
+            <div class="hero-ring">
+              <div class="hero-float-card-r bg-white text-[#0b1630] border border-white rounded-2xl p-5 w-[186px] sm:w-[214px]">
+                <div class="flex items-center justify-between text-[10px] font-extrabold uppercase tracking-widest text-[#1d63f0]">
+                  <span>BIO METRIC</span>
+                  <span class="px-1.5 py-0.5 rounded bg-[#edf3ff] text-[#1d63f0]">10 SEC</span>
+                </div>
+                <div class="mt-3 text-xs text-slate-500 font-semibold">맞춤 에너지 지표</div>
+                <div class="text-3xl sm:text-[32px] font-black tracking-tight leading-none mt-1 text-[#1d63f0]">최소 kcal</div>
+                <div class="mt-3 pt-2.5 border-t border-slate-100 text-[11px] font-bold text-slate-700 leading-snug">
+                  BMI · BMR · TDEE · 탄단지<br />실시간 슬라이더 계산
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
 
       <!-- Prev / Next Arrows -->
-      <button id="heroPrevBtn" type="button" aria-label="이전 슬라이드" class="hidden sm:flex items-center justify-center w-8 h-8 rounded-full bg-white/20 hover:bg-white/35 text-white backdrop-blur absolute left-3 top-1/2 -translate-y-1/2 transition">
-        <i data-lucide="chevron-left" class="w-4 h-4"></i>
+      <button id="heroPrevBtn" type="button" aria-label="이전 슬라이드" class="hidden sm:flex items-center justify-center w-10 h-10 rounded-full bg-white/20 hover:bg-white/35 text-white backdrop-blur border border-white/25 absolute left-3.5 top-1/2 -translate-y-1/2 transition z-20">
+        <i data-lucide="chevron-left" class="w-5 h-5"></i>
       </button>
-      <button id="heroNextBtn" type="button" aria-label="다음 슬라이드" class="hidden sm:flex items-center justify-center w-8 h-8 rounded-full bg-white/20 hover:bg-white/35 text-white backdrop-blur absolute right-3 top-1/2 -translate-y-1/2 transition">
-        <i data-lucide="chevron-right" class="w-4 h-4"></i>
+      <button id="heroNextBtn" type="button" aria-label="다음 슬라이드" class="hidden sm:flex items-center justify-center w-10 h-10 rounded-full bg-white/20 hover:bg-white/35 text-white backdrop-blur border border-white/25 absolute right-3.5 top-1/2 -translate-y-1/2 transition z-20">
+        <i data-lucide="chevron-right" class="w-5 h-5"></i>
       </button>
 
       <!-- Bottom Dots -->
-      <div id="heroDots" class="flex items-center justify-center gap-1.5 pb-1 pt-0.5 absolute bottom-2 left-1/2 -translate-x-1/2">
-        <button type="button" data-dot="0" class="hero-dot w-5 h-1.5 rounded-full bg-white transition-all" aria-label="슬라이드 1"></button>
-        <button type="button" data-dot="1" class="hero-dot w-1.5 h-1.5 rounded-full bg-white/45 transition-all" aria-label="슬라이드 2"></button>
-        <button type="button" data-dot="2" class="hero-dot w-1.5 h-1.5 rounded-full bg-white/45 transition-all" aria-label="슬라이드 3"></button>
-        <button type="button" data-dot="3" class="hero-dot w-1.5 h-1.5 rounded-full bg-white/45 transition-all" aria-label="슬라이드 4"></button>
+      <div id="heroDots" class="flex items-center justify-center gap-2 pb-1 pt-0.5 absolute bottom-3.5 left-1/2 -translate-x-1/2 z-20">
+        <button type="button" data-dot="0" class="hero-dot w-7 h-2 rounded-full bg-white transition-all shadow-sm" aria-label="슬라이드 1"></button>
+        <button type="button" data-dot="1" class="hero-dot w-2 h-2 rounded-full bg-white/45 transition-all" aria-label="슬라이드 2"></button>
+        <button type="button" data-dot="2" class="hero-dot w-2 h-2 rounded-full bg-white/45 transition-all" aria-label="슬라이드 3"></button>
+        <button type="button" data-dot="3" class="hero-dot w-2 h-2 rounded-full bg-white/45 transition-all" aria-label="슬라이드 4"></button>
       </div>
     </section>
 
     <!-- Hero Banner: S·A·B Tier Recommended Ingredients Board -->
-    <section id="tierBanner" class="bg-gradient-to-br from-white via-emerald-50/40 to-blue-50/40 border border-slate-200 rounded-2xl p-4 sm:p-5 shadow-sm">
+    <section id="tierBanner" class="bg-gradient-to-br from-white via-[#f7faff] to-[#eef4ff] border border-[#d6e3fb] rounded-2xl p-4 sm:p-5 shadow-[0_6px_24px_-12px_rgba(29,99,240,0.12)]">
       <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-3 mb-4">
         <div class="flex items-start gap-2.5">
-          <div class="w-9 h-9 rounded-xl bg-slate-900 text-white flex items-center justify-center shrink-0 mt-0.5 shadow-sm">
-            <i data-lucide="award" class="w-5 h-5 text-emerald-400"></i>
+          <div class="w-10 h-10 rounded-xl bg-[#1d63f0] text-white flex items-center justify-center shrink-0 mt-0.5 shadow-[0_8px_18px_-8px_rgba(29,99,240,0.7)]">
+            <i data-lucide="award" class="w-5 h-5 text-white"></i>
           </div>
           <div>
             <div class="flex flex-wrap items-center gap-2">
               <h2 class="text-base sm:text-lg font-extrabold tracking-tight text-slate-900">등급별 추천 원재료 순위</h2>
-              <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-bold bg-emerald-100 text-emerald-800 border border-emerald-200">실데이터 자동 산출</span>
+              <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-bold bg-[#edf3ff] text-[#1d63f0] border border-[#cde0ff]">실데이터 자동 산출</span>
             </div>
             <p class="text-xs text-slate-600 mt-0.5">클릭하면 아래 목록의 해당 카테고리로 바로 필터링·이동합니다.</p>
           </div>
@@ -366,7 +599,7 @@
 
     <!-- KPI Summary Row -->
     <section class="grid grid-cols-2 lg:grid-cols-4 gap-3">
-      <div class="bg-white border border-slate-200 rounded-xl p-4 shadow-sm">
+      <div class="bg-white border border-[#dce6f7] rounded-2xl p-4 sm:p-5 shadow-[0_4px_18px_-10px_rgba(29,99,240,0.1)] card-lift">
         <div class="text-xs font-medium text-slate-500 flex items-center justify-between">
           <span>비교 상품 수</span>
           <i data-lucide="layers" class="w-3.5 h-3.5 text-slate-400"></i>
@@ -378,19 +611,19 @@
         <p id="kpiCategoryHint" class="text-[11px] text-slate-500 mt-1 truncate">전체 카테고리 기준</p>
       </div>
 
-      <div class="bg-white border border-slate-200 rounded-xl p-4 shadow-sm">
+      <div class="bg-white border border-[#dce6f7] rounded-2xl p-4 sm:p-5 shadow-[0_4px_18px_-10px_rgba(29,99,240,0.1)] card-lift">
         <div class="text-xs font-medium text-slate-500 flex items-center justify-between">
           <span id="kpiBestLabel">최저 단백질 10g당</span>
           <i data-lucide="trophy" class="w-3.5 h-3.5 text-emerald-600"></i>
         </div>
         <div class="mt-2 flex items-baseline gap-1">
-          <span id="kpiBestPrice" class="text-2xl font-extrabold text-emerald-700 tabular-nums">-</span>
+          <span id="kpiBestPrice" class="text-2xl font-black text-[#1d63f0] tabular-nums">-</span>
           <span id="kpiBestUnit" class="text-xs text-slate-500">원</span>
         </div>
         <p id="kpiBestName" class="text-[11px] text-slate-600 mt-1 truncate">-</p>
       </div>
 
-      <div class="bg-white border border-slate-200 rounded-xl p-4 shadow-sm">
+      <div class="bg-white border border-[#dce6f7] rounded-2xl p-4 sm:p-5 shadow-[0_4px_18px_-10px_rgba(29,99,240,0.1)] card-lift">
         <div class="text-xs font-medium text-slate-500 flex items-center justify-between">
           <span id="kpiAvgLabel">평균 100g당 가격</span>
           <i data-lucide="bar-chart-3" class="w-3.5 h-3.5 text-blue-600"></i>
@@ -402,7 +635,7 @@
         <p id="kpiAvgSub" class="text-[11px] text-slate-500 mt-1 truncate">현재 필터 목록 평균</p>
       </div>
 
-      <div class="bg-white border border-slate-200 rounded-xl p-4 shadow-sm">
+      <div class="bg-white border border-[#dce6f7] rounded-2xl p-4 sm:p-5 shadow-[0_4px_18px_-10px_rgba(29,99,240,0.1)] card-lift">
         <div class="text-xs font-medium text-slate-500 flex items-center justify-between">
           <span>하루 식비 시뮬레이션</span>
           <i data-lucide="wallet" class="w-3.5 h-3.5 text-amber-600"></i>
@@ -549,12 +782,37 @@
 
     </div><!-- /groceryView -->
 
+    <!-- SERVICE 1.5: Supplement Stack Recommendations View -->
+    <section id="stacksView" class="hidden space-y-5">
+      <div class="bg-gradient-to-br from-teal-600 via-emerald-600 to-slate-900 text-white rounded-2xl p-5 sm:p-6 shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-4">
+        <div>
+          <div class="flex flex-wrap items-center gap-2 mb-1.5">
+            <span class="px-2.5 py-0.5 rounded-full bg-white/20 text-white text-[10px] font-bold">목적별 맞춤 큐레이션</span>
+            <span class="text-[11px] text-emerald-100">참고 기준가 · 2026-12</span>
+          </div>
+          <h2 class="text-lg sm:text-2xl font-extrabold tracking-tight">영양제 조합 추천</h2>
+          <p class="text-xs sm:text-sm text-emerald-50/90 mt-1">운동 목적에 맞춰 서로 시너지가 좋은 핵심 성분 조합과 1일·월 예상 비용을 한눈에 비교해 보세요.</p>
+        </div>
+        <div class="bg-white/15 backdrop-blur border border-white/20 rounded-xl px-4 py-3 text-right shrink-0">
+          <div class="text-[11px] text-emerald-100">추천 조합</div>
+          <div class="text-2xl font-extrabold tabular-nums">4<span class="text-xs font-medium text-emerald-100 ml-1">가지</span></div>
+        </div>
+      </div>
+
+      <div id="stacksGrid" class="grid grid-cols-1 lg:grid-cols-2 gap-4"></div>
+
+      <div class="bg-slate-100 border border-slate-200 rounded-xl px-4 py-2.5 text-[11px] text-slate-600 flex items-center gap-2">
+        <i data-lucide="info" class="w-4 h-4 text-slate-400 shrink-0"></i>
+        <span>건강기능식품 참고용 정보이며 질환이나 복용 중인 약물이 있으면 전문가와 상담 후 섭취하세요.</span>
+      </div>
+    </section>
+
     <!-- SERVICE 2: Home Gym Equipment View -->
     <section id="homegymView" class="hidden space-y-5">
       <div class="bg-gradient-to-br from-slate-900 to-slate-800 text-white rounded-2xl p-5 shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-4">
         <div>
           <div class="flex flex-wrap items-center gap-2 mb-1.5">
-            <span class="px-2 py-0.5 rounded bg-blue-500/20 text-blue-300 text-[10px] font-bold">고수수료 · 객단가 비교</span>
+            <span class="px-2 py-0.5 rounded bg-blue-500/20 text-blue-300 text-[10px] font-bold">인기 · 공간·소음 비교</span>
             <span class="text-[11px] text-slate-400">참고 기준가 · 실가격 API 연동 전 예시</span>
           </div>
           <h2 class="text-lg sm:text-xl font-extrabold tracking-tight">홈짐 · 운동기구 공간·소음 비교</h2>
@@ -648,7 +906,7 @@
       <div class="bg-gradient-to-br from-emerald-50 via-white to-teal-50 border border-emerald-200 rounded-2xl p-5 shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-4">
         <div>
           <div class="flex flex-wrap items-center gap-2 mb-1.5">
-            <span class="px-2 py-0.5 rounded bg-emerald-600 text-white text-[10px] font-bold">고수수료 · 정기구독</span>
+            <span class="px-2 py-0.5 rounded bg-emerald-600 text-white text-[10px] font-bold">추천 · 정기구독</span>
             <span class="text-[11px] text-emerald-800 font-medium">참고 기준가 · 실가격 API 연동 전 예시</span>
           </div>
           <h2 class="text-lg sm:text-xl font-extrabold tracking-tight text-slate-900">고효율 영양제 · 정기 식단 구독 비교</h2>
@@ -656,7 +914,7 @@
         </div>
         <div class="bg-white border border-emerald-200 rounded-xl px-4 py-3 text-right shrink-0">
           <div class="text-[11px] text-slate-500">비교 항목 수</div>
-          <div class="text-2xl font-extrabold text-emerald-700 tabular-nums"><span id="nutCount">0</span><span class="text-xs font-medium text-slate-500 ml-1">종</span></div>
+          <div class="text-2xl font-black text-[#1d63f0] tabular-nums"><span id="nutCount">0</span><span class="text-xs font-medium text-slate-500 ml-1">종</span></div>
         </div>
       </div>
 
@@ -713,17 +971,17 @@
           </div>
           <div>
             <label class="block text-[11px] font-semibold text-slate-600 mb-1">나이 (세)</label>
-            <input id="hcAge" type="number" min="14" max="95" value="29" class="w-full px-3 py-1.5 text-sm border border-slate-300 rounded-lg tabular-nums focus:outline-none focus:ring-2 focus:ring-blue-500" />
+            <input id="hcAge" type="text" inputmode="numeric" maxlength="3" value="" placeholder="나이를 입력해주세요" class="w-full px-3 py-1.5 text-sm border border-slate-300 rounded-lg tabular-nums placeholder:text-slate-400/80 focus:outline-none focus:ring-2 focus:ring-blue-500" />
             <input id="hcAgeSlider" type="range" min="14" max="85" step="1" value="29" class="gd-slider gd-blue mt-2" />
           </div>
           <div>
             <label class="block text-[11px] font-semibold text-slate-600 mb-1">키 (cm)</label>
-            <input id="hcHeight" type="number" min="120" max="220" step="0.5" value="175" class="w-full px-3 py-1.5 text-sm border border-slate-300 rounded-lg tabular-nums focus:outline-none focus:ring-2 focus:ring-blue-500" />
+            <input id="hcHeight" type="text" inputmode="decimal" maxlength="5" value="" placeholder="키를 입력해주세요" class="w-full px-3 py-1.5 text-sm border border-slate-300 rounded-lg tabular-nums placeholder:text-slate-400/80 focus:outline-none focus:ring-2 focus:ring-blue-500" />
             <input id="hcHeightSlider" type="range" min="140" max="205" step="0.5" value="175" class="gd-slider mt-2" />
           </div>
           <div>
             <label class="block text-[11px] font-semibold text-slate-600 mb-1">몸무게 (kg)</label>
-            <input id="hcWeight" type="number" min="30" max="200" step="0.5" value="73" class="w-full px-3 py-1.5 text-sm border border-slate-300 rounded-lg tabular-nums focus:outline-none focus:ring-2 focus:ring-blue-500" />
+            <input id="hcWeight" type="text" inputmode="decimal" maxlength="5" value="" placeholder="몸무게를 입력해주세요" class="w-full px-3 py-1.5 text-sm border border-slate-300 rounded-lg tabular-nums placeholder:text-slate-400/80 focus:outline-none focus:ring-2 focus:ring-blue-500" />
             <input id="hcWeightSlider" type="range" min="40" max="140" step="0.5" value="73" class="gd-slider gd-rose mt-2" />
           </div>
           <div class="col-span-2">
@@ -737,6 +995,15 @@
             </select>
           </div>
         </div>
+      </div>
+
+      <!-- Prompt shown before age, height, weight are all entered -->
+      <div id="hcEmptyPrompt" class="bg-blue-50/60 border border-dashed border-blue-200 rounded-2xl px-5 py-6 text-center space-y-1.5">
+        <div class="w-10 h-10 rounded-full bg-white text-blue-600 border border-blue-200 flex items-center justify-center mx-auto shadow-sm">
+          <i data-lucide="calculator" class="w-5 h-5"></i>
+        </div>
+        <p class="text-sm font-bold text-slate-800">나이·키·몸무게를 입력하면 계산 결과가 표시됩니다</p>
+        <p class="text-xs text-slate-500">위 입력칸에 숫자만 입력하거나 슬라이더를 움직여 바로 BMI·BMR·TDEE·탄단지를 확인해 보세요.</p>
       </div>
 
       <!-- Main Results Grid: BMI + BMR/TDEE -->
@@ -970,7 +1237,7 @@
         </div>
         <div>
           <h3 class="text-sm font-extrabold">브랜드 입점 · 공동구매 · 헬스장 센터 제휴 안내</h3>
-          <p class="text-xs text-slate-300 mt-0.5">직접 제휴(10~20% 마진 모델), 한정 공동구매, 지역 센터 무료체험 리드 연동을 논의하실 파트너사를 기다립니다.</p>
+          <p class="text-xs text-slate-300 mt-0.5">직접 제휴(10~20% 마진 모델), 한정 공동구매, 지역 센터 무료체험 무료체험 신청 연동을 논의하실 파트너사를 기다립니다.</p>
         </div>
       </div>
       <button id="footerPartnerBtn" type="button" class="shrink-0 px-4 py-2 rounded-lg bg-emerald-500 hover:bg-emerald-600 text-white text-xs font-bold transition">제휴 문의하기</button>
@@ -1321,7 +1588,7 @@
       <div class="px-5 py-4 border-b border-slate-100 flex items-center justify-between">
         <div>
           <h2 class="text-base font-bold text-slate-900">브랜드 입점 · 공동구매 · 센터 제휴 문의</h2>
-          <p class="text-[11px] text-slate-500 mt-0.5">직접 제휴(10~20% 마진 모델) · 무료체험 리드 연동</p>
+          <p class="text-[11px] text-slate-500 mt-0.5">직접 제휴(10~20% 마진 모델) · 무료체험 무료체험 신청 연동</p>
         </div>
         <button id="closePartnerModalBtn" type="button" class="p-1.5 rounded-lg text-slate-400 hover:text-slate-700 hover:bg-slate-100">
           <i data-lucide="x" class="w-5 h-5"></i>
@@ -1333,7 +1600,7 @@
           <select id="partnerType" class="w-full px-3 py-2 text-sm border border-slate-300 rounded-lg bg-white">
             <option value="브랜드 입점/단가 노출">브랜드 입점 / 단가 디렉토리 노출</option>
             <option value="공동구매 제안">공동구매 / 한정 특가 제안</option>
-            <option value="헬스장·PT 센터 제휴">헬스장 · PT 센터 무료체험 리드 제휴</option>
+            <option value="헬스장·PT 센터 제휴">헬스장 · PT 센터 무료체험 무료체험 제휴</option>
           </select>
         </div>
         <div>
@@ -1387,514 +1654,122 @@
     // Nutrition values are per 100g (or per 100ml for RTD beverages).
     // Prices are clearly marked as reference estimates (2026-12).
     const BASE_PRODUCTS = [
-      // 닭가슴살 (6종 - 비중 강화)
-      {
-        id: 'ck-harim-raw',
-        brand: '하림',
-        name: 'IFF 냉동 무항생제 생닭가슴살 1kg',
-        category: '닭가슴살',
-        price: 9440,
-        totalGrams: 1000,
-        unitCount: 10,
-        unitLabel: '100g',
-        servingGrams: 100,
-        kcal100: 109,
-        protein100: 23.0,
-        carbs100: 0,
-        sugar100: 0,
-        fat100: 1.5,
-        fiber100: 0,
-        storage: '냉동',
-        isBulk: true,
-        priceNote: '6봉 묶음 환산 참고가',
-        tags: ['생닭가슴살', '무항생제', '초가성비', '대용량']
-      },
-      {
-        id: 'ck-maniker-raw',
-        brand: '마니커',
-        name: 'IQF 국내산 냉동 생닭가슴살 1kg',
-        category: '닭가슴살',
-        price: 9500,
-        totalGrams: 1000,
-        unitCount: 10,
-        unitLabel: '100g',
-        servingGrams: 100,
-        kcal100: 108,
-        protein100: 22.8,
-        carbs100: 0,
-        sugar100: 0,
-        fat100: 1.3,
-        fiber100: 0,
-        storage: '냉동',
-        isBulk: true,
-        priceNote: '1봉 참고 기준가',
-        tags: ['생닭가슴살', '국내산', '개별냉동']
-      },
-      {
-        id: 'ck-harim-orig',
-        brand: '하림',
-        name: '닭가슴살 오리지널 1kg (100g×10팩)',
-        category: '닭가슴살',
-        price: 18780,
-        totalGrams: 1000,
-        unitCount: 10,
-        unitLabel: '1팩(100g)',
-        servingGrams: 100,
-        kcal100: 125,
-        protein100: 26.0,
-        carbs100: 1.0,
-        sugar100: 0,
-        fat100: 1.9,
-        fiber100: 0,
-        storage: '냉동',
-        isBulk: true,
-        priceNote: '10팩 묶음 참고가',
-        tags: ['즉석섭취', '고함량', '저당']
-      },
-      {
-        id: 'ck-masitdak-steam',
-        brand: '맛있닭',
-        name: '스팀 닭가슴살 오리지널 100g×10팩',
-        category: '닭가슴살',
-        price: 21900,
-        totalGrams: 1000,
-        unitCount: 10,
-        unitLabel: '1팩(100g)',
-        servingGrams: 100,
-        kcal100: 145,
-        protein100: 21.0,
-        carbs100: 2.0,
-        sugar100: 1.0,
-        fat100: 6.0,
-        fiber100: 0,
-        storage: '냉동',
-        isBulk: false,
-        priceNote: '10팩 묶음 참고 기준가',
-        tags: ['스팀', '촉촉함', '간편식']
-      },
-      {
-        id: 'ck-imdak-sausage',
-        brand: '아임닭',
-        name: '프랑크 닭가슴살 소시지 120g×10팩',
-        category: '닭가슴살',
-        price: 23500,
-        totalGrams: 1200,
-        unitCount: 10,
-        unitLabel: '1팩(120g)',
-        servingGrams: 120,
-        kcal100: 142,
-        protein100: 17.5,
-        carbs100: 3.0,
-        sugar100: 1.5,
-        fat100: 6.5,
-        fiber100: 0.5,
-        storage: '냉동',
-        isBulk: false,
-        priceNote: '10팩 묶음 참고 기준가',
-        tags: ['소시지', '식감', '간편식']
-      },
-      {
-        id: 'ck-masitdak-ball',
-        brand: '맛있닭',
-        name: '닭가슴살 볼 오리지널 100g×10팩',
-        category: '닭가슴살',
-        price: 20900,
-        totalGrams: 1000,
-        unitCount: 10,
-        unitLabel: '1팩(100g)',
-        servingGrams: 100,
-        kcal100: 135,
-        protein100: 20.0,
-        carbs100: 4.5,
-        sugar100: 1.5,
-        fat100: 4.0,
-        fiber100: 0.5,
-        storage: '냉동',
-        isBulk: false,
-        priceNote: '10팩 묶음 참고 기준가',
-        tags: ['닭가슴살볼', '도시락', '간편식']
-      },
-
-      // 신선 채소·샐러드 (6종 - 추가 요청 반영)
-      {
-        id: 'vg-broccoli',
-        brand: '바른씨',
-        name: '냉동 브로콜리 1kg',
-        category: '신선 채소·샐러드',
-        price: 3970,
-        totalGrams: 1000,
-        unitCount: 10,
-        unitLabel: '1회(100g)',
-        servingGrams: 100,
-        kcal100: 34,
-        protein100: 2.8,
-        carbs100: 6.6,
-        sugar100: 1.7,
-        fat100: 0.4,
-        fiber100: 2.6,
-        storage: '냉동',
-        isBulk: true,
-        priceNote: '1kg 참고 기준가',
-        tags: ['채소', '저칼로리', '식이섬유', '가성비']
-      },
-      {
-        id: 'vg-cabbage',
-        brand: '국내산 산지직송',
-        name: '양배추 1통 (약 1.5kg)',
-        category: '신선 채소·샐러드',
-        price: 3200,
-        totalGrams: 1500,
-        unitCount: 15,
-        unitLabel: '1회(100g)',
-        servingGrams: 100,
-        kcal100: 25,
-        protein100: 1.3,
-        carbs100: 5.8,
-        sugar100: 3.2,
-        fat100: 0.1,
-        fiber100: 2.5,
-        storage: '냉장/신선',
-        isBulk: true,
-        priceNote: '1통 시중 참고 기준가',
-        tags: ['채소', '포만감', '저칼로리', '식이섬유']
-      },
-      {
-        id: 'vg-mixsalad',
-        brand: '유러피안 샐러드',
-        name: '믹스 샐러드 팩 200g',
-        category: '신선 채소·샐러드',
-        price: 3480,
-        totalGrams: 200,
-        unitCount: 2,
-        unitLabel: '1회(100g)',
-        servingGrams: 100,
-        kcal100: 18,
-        protein100: 1.4,
-        carbs100: 3.1,
-        sugar100: 1.1,
-        fat100: 0.2,
-        fiber100: 1.8,
-        storage: '냉장/신선',
-        isBulk: false,
-        priceNote: '1팩 참고 기준가',
-        tags: ['샐러드', '세척채소', '간편식', '저칼로리']
-      },
-      {
-        id: 'vg-tomato',
-        brand: 'GAP 국내산',
-        name: '대추방울토마토 1kg',
-        category: '신선 채소·샐러드',
-        price: 7900,
-        totalGrams: 1000,
-        unitCount: 10,
-        unitLabel: '1회(100g)',
-        servingGrams: 100,
-        kcal100: 18,
-        protein100: 0.9,
-        carbs100: 3.9,
-        sugar100: 2.6,
-        fat100: 0.2,
-        fiber100: 1.2,
-        storage: '냉장/신선',
-        isBulk: true,
-        priceNote: '1kg 참고 기준가',
-        tags: ['채소', '간식대용', '저칼로리']
-      },
-      {
-        id: 'vg-cucumber',
-        brand: '국내산 신선채소',
-        name: '백오이 5입 (약 900g)',
-        category: '신선 채소·샐러드',
-        price: 4500,
-        totalGrams: 900,
-        unitCount: 5,
-        unitLabel: '1개(180g)',
-        servingGrams: 180,
-        kcal100: 15,
-        protein100: 0.7,
-        carbs100: 3.6,
-        sugar100: 1.7,
-        fat100: 0.1,
-        fiber100: 0.5,
-        storage: '냉장/신선',
-        isBulk: false,
-        priceNote: '5입 시중 참고 기준가',
-        tags: ['채소', '수분보충', '포만감', '저칼로리']
-      },
-      {
-        id: 'vg-mixedfrozen',
-        brand: '일반 식품',
-        name: '냉동 혼합야채 믹스 1kg',
-        category: '신선 채소·샐러드',
-        price: 4200,
-        totalGrams: 1000,
-        unitCount: 10,
-        unitLabel: '1회(100g)',
-        servingGrams: 100,
-        kcal100: 55,
-        protein100: 2.5,
-        carbs100: 10.5,
-        sugar100: 3.0,
-        fat100: 0.4,
-        fiber100: 3.2,
-        storage: '냉동',
-        isBulk: true,
-        priceNote: '1kg 참고 기준가',
-        tags: ['볶음밥용', '식이섬유', '대용량']
-      },
-
-      // 계란·난백 (2종)
-      {
-        id: 'eg-xl30',
-        brand: 'KF365',
-        name: '무항생제 특란 30구 (약 1.8kg)',
-        category: '계란·난백',
-        price: 10590,
-        totalGrams: 1800,
-        unitCount: 30,
-        unitLabel: '1구(60g)',
-        servingGrams: 120,
-        kcal100: 143,
-        protein100: 12.6,
-        carbs100: 1.1,
-        sugar100: 0.4,
-        fat100: 9.5,
-        fiber100: 0,
-        storage: '냉장/신선',
-        isBulk: true,
-        priceNote: '구당 353원 참고 기준가',
-        tags: ['완전식품', '무항생제', '대용량']
-      },
-      {
-        id: 'eg-white',
-        brand: '오뚜기',
-        name: '1등급 액상계란 난백액 1kg',
-        category: '계란·난백',
-        price: 5560,
-        totalGrams: 1000,
-        unitCount: 10,
-        unitLabel: '1회(100g)',
-        servingGrams: 100,
-        kcal100: 52,
-        protein100: 10.9,
-        carbs100: 0.7,
-        sugar100: 0.7,
-        fat100: 0.2,
-        fiber100: 0,
-        storage: '냉장/신선',
-        isBulk: true,
-        priceNote: '4개 묶음 환산 참고가',
-        tags: ['무지방', '저칼로리', '다이어트']
-      },
-
-      // 그릭요거트·유제품 (2종)
-      {
-        id: 'yg-kirkland',
-        brand: '커클랜드 시그니춰',
-        name: '무지방 그릭요거트 907g',
-        category: '그릭요거트·유제품',
-        price: 9990,
-        totalGrams: 907,
-        unitCount: 9,
-        unitLabel: '1회(100g)',
-        servingGrams: 100,
-        kcal100: 56,
-        protein100: 10.0,
-        carbs100: 3.1,
-        sugar100: 3.1,
-        fat100: 0,
-        fiber100: 0,
-        storage: '냉장/신선',
-        isBulk: true,
-        priceNote: '코스트코 참고 기준가',
-        tags: ['무지방', '꾸덕함', '고단백간식']
-      },
-      {
-        id: 'yg-hoodis',
-        brand: '일동후디스',
-        name: '그릭요거트 플레인 450g',
-        category: '그릭요거트·유제품',
-        price: 4900,
-        totalGrams: 450,
-        unitCount: 4.5,
-        unitLabel: '1회(100g)',
-        servingGrams: 100,
-        kcal100: 160,
-        protein100: 6.0,
-        carbs100: 16.0,
-        sugar100: 16.0,
-        fat100: 7.8,
-        fiber100: 0,
-        storage: '냉장/신선',
-        isBulk: false,
-        priceNote: '1통 참고 기준가',
-        tags: ['플레인', '간편간식']
-      },
-
-      // 참치·해산물·육류 (2종)
-      {
-        id: 'mt-dongwon-tuna',
-        brand: '동원F&B',
-        name: '라이트 스탠다드 참치 135g×10캔',
-        category: '참치·해산물·육류',
-        price: 20050,
-        totalGrams: 1350,
-        unitCount: 10,
-        unitLabel: '1캔(135g)',
-        servingGrams: 135,
-        kcal100: 210,
-        protein100: 19.0,
-        carbs100: 0,
-        sugar100: 0,
-        fat100: 15.0,
-        fiber100: 0,
-        storage: '상온',
-        isBulk: true,
-        priceNote: '10캔 묶음 참고가',
-        tags: ['상온보관', '비상식량', '고단백']
-      },
-      {
-        id: 'mt-beef-round',
-        brand: '냉장 소고기',
-        name: '소고기 우둔살(홍두깨살) 1kg',
-        category: '참치·해산물·육류',
-        price: 24900,
-        totalGrams: 1000,
-        unitCount: 10,
-        unitLabel: '1회(100g)',
-        servingGrams: 100,
-        kcal100: 138,
-        protein100: 22.4,
-        carbs100: 0,
-        sugar100: 0,
-        fat100: 4.7,
-        fiber100: 0,
-        storage: '냉장/신선',
-        isBulk: true,
-        priceNote: '수입/정육 1kg 참고 기준가',
-        tags: ['저지방소고기', '철분', '벌크업']
-      },
-
-      // 탄수화물·간편식 (3종)
-      {
-        id: 'cb-quaker-oats',
-        brand: '퀘이커',
-        name: '오트밀 오리지널 1kg',
-        category: '탄수화물·간편식',
-        price: 9900,
-        totalGrams: 1000,
-        unitCount: 25,
-        unitLabel: '1회(40g)',
-        servingGrams: 40,
-        kcal100: 370,
-        protein100: 11.0,
-        carbs100: 69.0,
-        sugar100: 4.0,
-        fat100: 7.0,
-        fiber100: 6.0,
-        storage: '상온',
-        isBulk: true,
-        priceNote: '1kg 참고 기준가',
-        tags: ['복합탄수', '식이섬유', '아침대용']
-      },
-      {
-        id: 'cb-brownrice',
-        brand: '햇반',
-        name: '발아현미밥 210g×12개',
-        category: '탄수화물·간편식',
-        price: 17900,
-        totalGrams: 2520,
-        unitCount: 12,
-        unitLabel: '1개(210g)',
-        servingGrams: 210,
-        kcal100: 145,
-        protein100: 2.8,
-        carbs100: 32.0,
-        sugar100: 0.2,
-        fat100: 0.5,
-        fiber100: 1.5,
-        storage: '상온',
-        isBulk: true,
-        priceNote: '12개 묶음 참고 기준가',
-        tags: ['간편밥', '현미', '도시락']
-      },
-      {
-        id: 'cb-sweetpotato',
-        brand: '냉동 군고구마',
-        name: '냉동 구운 군고구마 1kg',
-        category: '탄수화물·간편식',
-        price: 9800,
-        totalGrams: 1000,
-        unitCount: 10,
-        unitLabel: '1회(100g)',
-        servingGrams: 100,
-        kcal100: 132,
-        protein100: 1.6,
-        carbs100: 31.0,
-        sugar100: 8.5,
-        fat100: 0.2,
-        fiber100: 3.0,
-        storage: '냉동',
-        isBulk: true,
-        priceNote: '1kg 참고 기준가',
-        tags: ['다이어트탄수', '식이섬유', '간편식']
-      },
-
-      // RTD 단백질 음료 (2종)
-      {
-        id: 'rtd-selex',
-        brand: '셀렉스',
-        name: '프로핏 스포츠 WPI 드링크 초코 330ml×12팩',
-        category: 'RTD 단백질 음료',
-        price: 35900,
-        totalGrams: 3960,
-        unitCount: 12,
-        unitLabel: '1팩(330ml)',
-        servingGrams: 330,
-        kcal100: 36,
-        protein100: 6.1,
-        carbs100: 2.0,
-        sugar100: 0,
-        fat100: 0,
-        fiber100: 0,
-        storage: '상온',
-        isBulk: false,
-        priceNote: '12팩 참고 기준가 (팩당 20g)',
-        tags: ['WPI', '무설탕', '운동직후', '음료']
-      },
-      {
-        id: 'rtd-hymune',
-        brand: '일동후디스',
-        name: '하이뮨 프로틴 밸런스 액티브 250ml×18팩',
-        category: 'RTD 단백질 음료',
-        price: 31900,
-        totalGrams: 4500,
-        unitCount: 18,
-        unitLabel: '1팩(250ml)',
-        servingGrams: 250,
-        kcal100: 52,
-        protein100: 8.0,
-        carbs100: 3.6,
-        sugar100: 2.0,
-        fat100: 0.6,
-        fiber100: 0,
-        storage: '상온',
-        isBulk: false,
-        priceNote: '18팩 참고 기준가 (팩당 20g)',
-        tags: ['RTD', '편의점인기', '음료']
-      }
+      {"id": "cb-quaker-oats", "brand": "퀘이커", "name": "오트밀 오리지널 1kg", "category": "탄수화물", "subCat": "오트밀", "price": 6900, "totalGrams": 1000, "unitCount": 25, "unitLabel": "1회(40g)", "kcal100": 380, "protein100": 13.5, "carbs100": 67, "sugar100": 1.2, "fat100": 6.5, "fiber100": 10.0, "storage": "상온", "isBudget": true, "tags": ["복합탄수", "오트밀", "아침대용"]},
+      {"id": "cb-kellogg-oats", "brand": "켈로그", "name": "리얼 오트밀 오리지널 1kg", "category": "탄수화물", "subCat": "오트밀", "price": 7900, "totalGrams": 1000, "unitCount": 25, "unitLabel": "1회(40g)", "kcal100": 375, "protein100": 13.0, "carbs100": 66, "sugar100": 1.0, "fat100": 6.2, "fiber100": 9.5, "storage": "상온", "isBudget": false, "tags": ["오트밀", "간편식"]},
+      {"id": "cb-mysung-rolled", "brand": "미성", "name": "호주산 롤드 오트밀 2kg", "category": "탄수화물", "subCat": "오트밀", "price": 11900, "totalGrams": 2000, "unitCount": 50, "unitLabel": "1회(40g)", "kcal100": 372, "protein100": 12.8, "carbs100": 65, "sugar100": 1.0, "fat100": 6.5, "fiber100": 10.2, "storage": "상온", "isBudget": true, "tags": ["대용량", "오트밀", "가성비"]},
+      {"id": "cb-bobs-oats", "brand": "밥스레드밀", "name": "유기농 올드패션드 롤드오트 907g", "category": "탄수화물", "subCat": "오트밀", "price": 10500, "totalGrams": 907, "unitCount": 22.7, "unitLabel": "1회(40g)", "kcal100": 378, "protein100": 13.0, "carbs100": 67, "sugar100": 1.0, "fat100": 6.4, "fiber100": 9.8, "storage": "상온", "isBudget": false, "tags": ["유기농", "오트밀"]},
+      {"id": "cb-sweetpotato", "brand": "달콤한고구마", "name": "냉동 구운 군고구마 1kg", "category": "탄수화물", "subCat": "고구마", "price": 9900, "totalGrams": 1000, "unitCount": 10, "unitLabel": "100g", "kcal100": 140, "protein100": 1.6, "carbs100": 32, "sugar100": 8.0, "fat100": 0.2, "fiber100": 3.2, "storage": "냉동", "isBudget": false, "tags": ["간편식", "냉동고구마"]},
+      {"id": "cb-pum-sp", "brand": "해남 농가", "name": "꿀 호박고구마 (중) 3kg", "category": "탄수화물", "subCat": "고구마", "price": 13900, "totalGrams": 3000, "unitCount": 30, "unitLabel": "100g", "kcal100": 128, "protein100": 1.5, "carbs100": 30, "sugar100": 6.5, "fat100": 0.2, "fiber100": 3.0, "storage": "상온", "isBudget": true, "tags": ["원재료", "호박고구마", "대용량"]},
+      {"id": "cb-sp-pack", "brand": "올바른", "name": "아이스 군고구마 개별팩 100g×10팩", "category": "탄수화물", "subCat": "고구마", "price": 14900, "totalGrams": 1000, "unitCount": 10, "unitLabel": "1팩(100g)", "kcal100": 135, "protein100": 1.5, "carbs100": 31, "sugar100": 7.5, "fat100": 0.2, "fiber100": 3.0, "storage": "냉동", "isBudget": false, "tags": ["개별포장", "휴대용"]},
+      {"id": "cb-beniharuka", "brand": "영암 산지", "name": "베니하루카 밤고구마 2kg", "category": "탄수화물", "subCat": "고구마", "price": 9900, "totalGrams": 2000, "unitCount": 20, "unitLabel": "100g", "kcal100": 130, "protein100": 1.6, "carbs100": 30, "sugar100": 5.8, "fat100": 0.2, "fiber100": 3.3, "storage": "상온", "isBudget": true, "tags": ["밤고구마", "다이어트"]},
+      {"id": "cb-brownrice", "brand": "CJ 햇반", "name": "발아현미밥 210g×12개", "category": "탄수화물", "subCat": "현미·잡곡밥", "price": 17900, "totalGrams": 2520, "unitCount": 12, "unitLabel": "1개(210g)", "kcal100": 148, "protein100": 3.3, "carbs100": 32, "sugar100": 0.5, "fat100": 0.8, "fiber100": 2.1, "storage": "상온", "isBudget": false, "tags": ["현미", "즉석밥"]},
+      {"id": "cb-hetban-multi", "brand": "CJ 햇반", "name": "매일오곡밥 210g×12개", "category": "탄수화물", "subCat": "현미·잡곡밥", "price": 18500, "totalGrams": 2520, "unitCount": 12, "unitLabel": "1개(210g)", "kcal100": 150, "protein100": 3.5, "carbs100": 32, "sugar100": 0.6, "fat100": 0.9, "fiber100": 2.5, "storage": "상온", "isBudget": false, "tags": ["오곡밥", "즉석밥"]},
+      {"id": "cb-ottogi-brown", "brand": "오뚜기", "name": "발아현미밥 210g×12개", "category": "탄수화물", "subCat": "현미·잡곡밥", "price": 15900, "totalGrams": 2520, "unitCount": 12, "unitLabel": "1개(210g)", "kcal100": 146, "protein100": 3.2, "carbs100": 31.5, "sugar100": 0.4, "fat100": 0.7, "fiber100": 2.0, "storage": "상온", "isBudget": true, "tags": ["현미", "가성비"]},
+      {"id": "cb-raw-brown", "brand": "곰곰", "name": "국산 씻어나온 현미 4kg", "category": "탄수화물", "subCat": "현미·잡곡밥", "price": 15900, "totalGrams": 4000, "unitCount": 40, "unitLabel": "100g(생미)", "kcal100": 354, "protein100": 7.5, "carbs100": 74, "sugar100": 0.6, "fat100": 2.5, "fiber100": 3.9, "storage": "상온", "isBudget": true, "tags": ["대용량", "원재료", "취사용"]},
+      {"id": "cb-ww-bread", "brand": "삼립", "name": "로만밀 통밀 식빵 400g", "category": "탄수화물", "subCat": "통밀빵·바나나·감자", "price": 3600, "totalGrams": 400, "unitCount": 8, "unitLabel": "1장(50g)", "kcal100": 260, "protein100": 10.5, "carbs100": 45, "sugar100": 5.5, "fat100": 3.2, "fiber100": 5.5, "storage": "상온", "isBudget": false, "tags": ["통밀빵", "아침식사"]},
+      {"id": "cb-banana", "brand": "돌코리아", "name": "스위티오 바나나 1송이 (약 1.2kg)", "category": "탄수화물", "subCat": "통밀빵·바나나·감자", "price": 4500, "totalGrams": 1200, "unitCount": 8, "unitLabel": "1개(150g)", "kcal100": 89, "protein100": 1.1, "carbs100": 23, "sugar100": 12.0, "fat100": 0.3, "fiber100": 2.6, "storage": "상온", "isBudget": true, "tags": ["운동전", "칼륨", "과일"]},
+      {"id": "cb-potato", "brand": "국내산 산지직송", "name": "수미 감자 2kg", "category": "탄수화물", "subCat": "통밀빵·바나나·감자", "price": 6900, "totalGrams": 2000, "unitCount": 20, "unitLabel": "100g", "kcal100": 77, "protein100": 2.0, "carbs100": 17.5, "sugar100": 0.8, "fat100": 0.1, "fiber100": 2.2, "storage": "상온", "isBudget": true, "tags": ["원재료", "감자", "포만감"]},
+      {"id": "ck-harim-raw", "brand": "하림", "name": "IFF 냉동 무항생제 생닭가슴살 1kg", "category": "단백질", "subCat": "닭가슴살", "price": 9900, "totalGrams": 1000, "unitCount": 10, "unitLabel": "100g", "kcal100": 109, "protein100": 23.0, "carbs100": 0, "sugar100": 0, "fat100": 1.2, "fiber100": 0, "storage": "냉동", "isBudget": true, "tags": ["원재료", "생닭가슴살", "가성비"]},
+      {"id": "ck-maniker-raw", "brand": "마니커", "name": "IQF 국내산 냉동 생닭가슴살 1kg", "category": "단백질", "subCat": "닭가슴살", "price": 9500, "totalGrams": 1000, "unitCount": 10, "unitLabel": "100g", "kcal100": 108, "protein100": 22.8, "carbs100": 0, "sugar100": 0, "fat100": 1.2, "fiber100": 0, "storage": "냉동", "isBudget": true, "tags": ["원재료", "대용량"]},
+      {"id": "ck-harim-orig", "brand": "하림", "name": "닭가슴살 오리지널 1kg (100g×10팩)", "category": "단백질", "subCat": "닭가슴살", "price": 16900, "totalGrams": 1000, "unitCount": 10, "unitLabel": "1팩(100g)", "kcal100": 120, "protein100": 24.0, "carbs100": 1.0, "sugar100": 0.5, "fat100": 1.8, "fiber100": 0, "storage": "냉장", "isBudget": false, "tags": ["조리완성", "간편식"]},
+      {"id": "ck-masitdak-steam", "brand": "맛있닭", "name": "스팀 닭가슴살 오리지널 100g×10팩", "category": "단백질", "subCat": "닭가슴살", "price": 18900, "totalGrams": 1000, "unitCount": 10, "unitLabel": "1팩(100g)", "kcal100": 132, "protein100": 22.5, "carbs100": 2.5, "sugar100": 1.0, "fat100": 3.1, "fiber100": 0, "storage": "냉동", "isBudget": false, "tags": ["스팀", "촉촉함"]},
+      {"id": "ck-imdak-sausage", "brand": "아임닭", "name": "프랑크 닭가슴살 소시지 120g×10팩", "category": "단백질", "subCat": "닭가슴살", "price": 22900, "totalGrams": 1200, "unitCount": 10, "unitLabel": "1팩(120g)", "kcal100": 145, "protein100": 20.0, "carbs100": 3.5, "sugar100": 1.5, "fat100": 5.2, "fiber100": 0, "storage": "냉동", "isBudget": false, "tags": ["소시지", "맛보장"]},
+      {"id": "ck-masitdak-ball", "brand": "맛있닭", "name": "닭가슴살 볼 오리지널 100g×10팩", "category": "단백질", "subCat": "닭가슴살", "price": 18500, "totalGrams": 1000, "unitCount": 10, "unitLabel": "1팩(100g)", "kcal100": 138, "protein100": 21.0, "carbs100": 3.8, "sugar100": 1.2, "fat100": 4.0, "fiber100": 0, "storage": "냉동", "isBudget": false, "tags": ["한입볼", "간편식"]},
+      {"id": "eg-xl30", "brand": "KF365", "name": "무항생제 특란 30구 (약 1.8kg)", "category": "단백질", "subCat": "계란·난백", "price": 7980, "totalGrams": 1800, "unitCount": 30, "unitLabel": "1구(60g)", "kcal100": 143, "protein100": 12.6, "carbs100": 0.8, "sugar100": 0.4, "fat100": 9.5, "fiber100": 0, "storage": "냉장", "isBudget": true, "tags": ["완전식품", "가성비"]},
+      {"id": "eg-white", "brand": "오뚜기", "name": "1등급 액상계란 난백액 1kg", "category": "단백질", "subCat": "계란·난백", "price": 6900, "totalGrams": 1000, "unitCount": 10, "unitLabel": "100g", "kcal100": 52, "protein100": 10.9, "carbs100": 0.7, "sugar100": 0.5, "fat100": 0.2, "fiber100": 0, "storage": "냉장", "isBudget": true, "tags": ["무지방", "난백", "다이어트"]},
+      {"id": "eg-smoked30", "brand": "행복담기", "name": "무항생제 훈제란 30구", "category": "단백질", "subCat": "계란·난백", "price": 14900, "totalGrams": 1500, "unitCount": 30, "unitLabel": "1구(50g)", "kcal100": 148, "protein100": 12.5, "carbs100": 1.2, "sugar100": 0.5, "fat100": 9.8, "fiber100": 0, "storage": "상온", "isBudget": false, "tags": ["훈제란", "간편휴대"]},
+      {"id": "eg-baked30", "brand": "감동란/곰곰", "name": "맥반석 구운계란 30구", "category": "단백질", "subCat": "계란·난백", "price": 13900, "totalGrams": 1500, "unitCount": 30, "unitLabel": "1구(50g)", "kcal100": 145, "protein100": 12.4, "carbs100": 1.0, "sugar100": 0.3, "fat100": 9.4, "fiber100": 0, "storage": "상온", "isBudget": true, "tags": ["구운계란", "휴대용"]},
+      {"id": "mt-beef-round", "brand": "냉장 소고기", "name": "우둔살(홍두깨살) 1kg", "category": "단백질", "subCat": "소고기·육류", "price": 25900, "totalGrams": 1000, "unitCount": 10, "unitLabel": "100g", "kcal100": 132, "protein100": 22.0, "carbs100": 0, "sugar100": 0, "fat100": 4.5, "fiber100": 0, "storage": "냉장", "isBudget": false, "tags": ["저지방소고기", "벌크업"]},
+      {"id": "mt-pork-tender", "brand": "한돈", "name": "냉장 돼지고기 안심 1kg", "category": "단백질", "subCat": "소고기·육류", "price": 12900, "totalGrams": 1000, "unitCount": 10, "unitLabel": "100g", "kcal100": 118, "protein100": 21.5, "carbs100": 0, "sugar100": 0, "fat100": 3.1, "fiber100": 0, "storage": "냉장", "isBudget": true, "tags": ["가성비육류", "저지방"]},
+      {"id": "mt-beef-us", "brand": "미국산 초이스", "name": "소고기 부채살 구이용 1kg", "category": "단백질", "subCat": "소고기·육류", "price": 27900, "totalGrams": 1000, "unitCount": 10, "unitLabel": "100g", "kcal100": 175, "protein100": 20.0, "carbs100": 0, "sugar100": 0, "fat100": 10.2, "fiber100": 0, "storage": "냉동", "isBudget": false, "tags": ["스테이크", "철분"]},
+      {"id": "mt-beef-mince", "brand": "호주산 목초육", "name": "소고기 우둔살 다짐육 1kg", "category": "단백질", "subCat": "소고기·육류", "price": 21900, "totalGrams": 1000, "unitCount": 10, "unitLabel": "100g", "kcal100": 140, "protein100": 21.5, "carbs100": 0, "sugar100": 0, "fat100": 5.5, "fiber100": 0, "storage": "냉동", "isBudget": true, "tags": ["밀프렙", "다짐육"]},
+      {"id": "mt-dongwon-tuna", "brand": "동원F&B", "name": "라이트 스탠다드 참치 135g×10캔", "category": "단백질", "subCat": "참치·해산물", "price": 21900, "totalGrams": 1350, "unitCount": 10, "unitLabel": "1캔(135g)", "kcal100": 132, "protein100": 19.0, "carbs100": 0, "sugar100": 0, "fat100": 6.2, "fiber100": 0, "storage": "상온", "isBudget": true, "tags": ["참치캔", "상온보관"]},
+      {"id": "mt-sajo-tuna", "brand": "사조대림", "name": "사조참치 살코기 안심따개 135g×10캔", "category": "단백질", "subCat": "참치·해산물", "price": 19900, "totalGrams": 1350, "unitCount": 10, "unitLabel": "1캔(135g)", "kcal100": 130, "protein100": 18.8, "carbs100": 0, "sugar100": 0, "fat100": 5.9, "fiber100": 0, "storage": "상온", "isBudget": true, "tags": ["참치캔", "가성비"]},
+      {"id": "mt-salmon-fillet", "brand": "동원/노르웨이산", "name": "냉동 생연어 필렛(횟감/구이용) 500g", "category": "단백질", "subCat": "참치·해산물", "price": 18900, "totalGrams": 500, "unitCount": 5, "unitLabel": "100g", "kcal100": 206, "protein100": 20.0, "carbs100": 0, "sugar100": 0, "fat100": 13.4, "fiber100": 0, "storage": "냉동", "isBudget": false, "tags": ["오메가3", "연어"]},
+      {"id": "mt-shrimp-frozen", "brand": "비비고/곰곰", "name": "냉동 손질 칵테일 새우살 900g", "category": "단백질", "subCat": "참치·해산물", "price": 15900, "totalGrams": 900, "unitCount": 9, "unitLabel": "100g", "kcal100": 85, "protein100": 18.0, "carbs100": 0.5, "sugar100": 0, "fat100": 0.9, "fiber100": 0, "storage": "냉동", "isBudget": true, "tags": ["초저지방", "새우"]},
+      {"id": "yg-kirkland", "brand": "커클랜드 시그니춰", "name": "무지방 그릭요거트 907g", "category": "단백질", "subCat": "그릭요거트·두부", "price": 8900, "totalGrams": 907, "unitCount": 9.1, "unitLabel": "100g", "kcal100": 59, "protein100": 10.3, "carbs100": 3.6, "sugar100": 3.2, "fat100": 0.4, "fiber100": 0, "storage": "냉장", "isBudget": true, "tags": ["무지방", "그릭요거트"]},
+      {"id": "yg-hoodis", "brand": "일동후디스", "name": "그릭요거트 플레인 450g", "category": "단백질", "subCat": "그릭요거트·두부", "price": 5400, "totalGrams": 450, "unitCount": 4.5, "unitLabel": "100g", "kcal100": 90, "protein100": 8.0, "carbs100": 5.5, "sugar100": 4.2, "fat100": 4.0, "fiber100": 0, "storage": "냉장", "isBudget": false, "tags": ["꾸덕함", "그릭요거트"]},
+      {"id": "yg-tofu-firm", "brand": "풀무원", "name": "국산콩 부침용 단단한 두부 300g×2모", "category": "단백질", "subCat": "그릭요거트·두부", "price": 4400, "totalGrams": 600, "unitCount": 2, "unitLabel": "1모(300g)", "kcal100": 88, "protein100": 9.0, "carbs100": 2.2, "sugar100": 0.5, "fat100": 4.5, "fiber100": 1.2, "storage": "냉장", "isBudget": true, "tags": ["식물성단백질", "두부"]},
+      {"id": "yg-tofu-soft", "brand": "CJ 행복한콩", "name": "국산콩 순두부 350g×2봉", "category": "단백질", "subCat": "그릭요거트·두부", "price": 3600, "totalGrams": 700, "unitCount": 2, "unitLabel": "1봉(350g)", "kcal100": 52, "protein100": 5.5, "carbs100": 1.5, "sugar100": 0.4, "fat100": 2.5, "fiber100": 0.6, "storage": "냉장", "isBudget": true, "tags": ["소화편함", "순두부"]},
+      {"id": "rtd-selex", "brand": "셀렉스", "name": "프로핏 스포츠 WPI 드링크 초코 330ml×12팩", "category": "단백질", "subCat": "RTD 음료", "price": 25900, "totalGrams": 3960, "unitCount": 12, "unitLabel": "1팩(330ml)", "kcal100": 33, "protein100": 6.1, "carbs100": 1.8, "sugar100": 0, "fat100": 0.2, "fiber100": 0, "storage": "상온", "isBudget": false, "tags": ["RTD", "WPI", "무당"]},
+      {"id": "rtd-hymune", "brand": "일동후디스", "name": "하이뮨 프로틴 밸런스 액티브 250ml×18팩", "category": "단백질", "subCat": "RTD 음료", "price": 29900, "totalGrams": 4500, "unitCount": 18, "unitLabel": "1팩(250ml)", "kcal100": 56, "protein100": 8.0, "carbs100": 3.6, "sugar100": 0.8, "fat100": 1.2, "fiber100": 0, "storage": "상온", "isBudget": true, "tags": ["RTD", "고단백음료"]},
+      {"id": "rtd-takefit", "brand": "남양유업", "name": "테이크핏 맥스 초코 250ml×24팩", "category": "단백질", "subCat": "RTD 음료", "price": 37900, "totalGrams": 6000, "unitCount": 24, "unitLabel": "1팩(250ml)", "kcal100": 52, "protein100": 8.4, "carbs100": 2.0, "sugar100": 0.4, "fat100": 1.0, "fiber100": 0, "storage": "상온", "isBudget": true, "tags": ["RTD", "21g단백질", "저당"]},
+      {"id": "ft-almond-1kg", "brand": "바프/캘리포니아", "name": "구운 아몬드 무염 1kg", "category": "지방", "subCat": "견과류", "price": 15900, "totalGrams": 1000, "unitCount": 33.3, "unitLabel": "1회(30g)", "kcal100": 598, "protein100": 21.0, "carbs100": 21.0, "sugar100": 4.2, "fat100": 52.0, "fiber100": 12.0, "storage": "상온", "isBudget": true, "tags": ["불포화지방", "비타민E", "무염"]},
+      {"id": "ft-walnut-1kg", "brand": "커클랜드 시그니춰", "name": "미국산 호두 반태 1.36kg", "category": "지방", "subCat": "견과류", "price": 19900, "totalGrams": 1360, "unitCount": 45.3, "unitLabel": "1회(30g)", "kcal100": 654, "protein100": 15.0, "carbs100": 14.0, "sugar100": 2.6, "fat100": 65.0, "fiber100": 6.7, "storage": "상온", "isBudget": true, "tags": ["오메가3", "호두", "대용량"]},
+      {"id": "ft-brazilnut", "brand": "너트하우스", "name": "페루산 브라질너트 500g", "category": "지방", "subCat": "견과류", "price": 13900, "totalGrams": 500, "unitCount": 25, "unitLabel": "1회(20g)", "kcal100": 656, "protein100": 14.3, "carbs100": 12.3, "sugar100": 2.3, "fat100": 66.4, "fiber100": 7.5, "storage": "상온", "isBudget": false, "tags": ["셀레늄", "견과류"]},
+      {"id": "ft-macadamia", "brand": "투데이넛", "name": "호주산 볶음 마카다미아 400g", "category": "지방", "subCat": "견과류", "price": 16900, "totalGrams": 400, "unitCount": 16, "unitLabel": "1회(25g)", "kcal100": 718, "protein100": 7.9, "carbs100": 13.8, "sugar100": 4.6, "fat100": 75.8, "fiber100": 8.6, "storage": "상온", "isBudget": false, "tags": ["키토", "단일불포화"]},
+      {"id": "ft-pb-pure", "brand": "슈퍼너츠", "name": "100% 땅콩버터 크런치 460g", "category": "지방", "subCat": "땅콩버터", "price": 9900, "totalGrams": 460, "unitCount": 23, "unitLabel": "1회(20g)", "kcal100": 605, "protein100": 25.0, "carbs100": 18.0, "sugar100": 4.0, "fat100": 50.0, "fiber100": 7.5, "storage": "상온", "isBudget": true, "tags": ["무첨가", "땅콩100%"]},
+      {"id": "ft-pb-skippy", "brand": "스키피", "name": "수퍼청크 땅콩버터 1.13kg", "category": "지방", "subCat": "땅콩버터", "price": 14500, "totalGrams": 1130, "unitCount": 56.5, "unitLabel": "1회(20g)", "kcal100": 594, "protein100": 21.9, "carbs100": 21.9, "sugar100": 9.4, "fat100": 50.0, "fiber100": 6.3, "storage": "상온", "isBudget": true, "tags": ["대용량", "가성비"]},
+      {"id": "ft-pb-maeile", "brand": "마이노멀", "name": "저당 땅콩버터 크리미 340g", "category": "지방", "subCat": "땅콩버터", "price": 10900, "totalGrams": 340, "unitCount": 17, "unitLabel": "1회(20g)", "kcal100": 580, "protein100": 24.0, "carbs100": 16.0, "sugar100": 2.5, "fat100": 48.0, "fiber100": 8.0, "storage": "상온", "isBudget": false, "tags": ["저당", "땅콩버터"]},
+      {"id": "ft-olive-kirkland", "brand": "커클랜드 시그니춰", "name": "스페인 엑스트라버진 올리브유 1L", "category": "지방", "subCat": "올리브·MCT오일", "price": 22900, "totalGrams": 920, "unitCount": 61, "unitLabel": "1스푼(15ml)", "kcal100": 884, "protein100": 0, "carbs100": 0, "sugar100": 0, "fat100": 100.0, "fiber100": 0, "storage": "상온", "isBudget": true, "tags": ["올리브오일", "불포화지방"]},
+      {"id": "ft-olive-olio", "brand": "올리오사비오", "name": "유기농 엑스트라버진 올리브오일 500ml", "category": "지방", "subCat": "올리브·MCT오일", "price": 19900, "totalGrams": 460, "unitCount": 33, "unitLabel": "1스푼(15ml)", "kcal100": 884, "protein100": 0, "carbs100": 0, "sugar100": 0, "fat100": 100.0, "fiber100": 0, "storage": "상온", "isBudget": false, "tags": ["냉압착", "유기농"]},
+      {"id": "ft-mct-sports", "brand": "스포츠리서치", "name": "유기농 MCT 오일 473ml", "category": "지방", "subCat": "올리브·MCT오일", "price": 26900, "totalGrams": 440, "unitCount": 31, "unitLabel": "1스푼(15ml)", "kcal100": 860, "protein100": 0, "carbs100": 0, "sugar100": 0, "fat100": 93.3, "fiber100": 0, "storage": "상온", "isBudget": false, "tags": ["MCT오일", "방탄커피", "키토"]},
+      {"id": "ft-avocado-frozen", "brand": "아보피아", "name": "냉동 슬라이스 아보카도 500g", "category": "지방", "subCat": "아보카도·씨앗", "price": 9900, "totalGrams": 500, "unitCount": 5, "unitLabel": "100g", "kcal100": 160, "protein100": 2.0, "carbs100": 8.5, "sugar100": 0.7, "fat100": 14.7, "fiber100": 6.7, "storage": "냉동", "isBudget": true, "tags": ["아보카도", "샐러드토핑"]},
+      {"id": "ft-chiaseed", "brand": "나우푸드", "name": "유기농 블랙 치아시드 454g", "category": "지방", "subCat": "아보카도·씨앗", "price": 11900, "totalGrams": 454, "unitCount": 30, "unitLabel": "1회(15g)", "kcal100": 486, "protein100": 16.5, "carbs100": 42.1, "sugar100": 0, "fat100": 30.7, "fiber100": 34.4, "storage": "상온", "isBudget": false, "tags": ["오메가3", "식이섬유", "씨앗"]},
+      {"id": "vg-cabbage", "brand": "국내산 산지직송", "name": "양배추 1통 (약 1.5kg)", "category": "섬유질", "subCat": "믹스 샐러드·양배추", "price": 3500, "totalGrams": 1500, "unitCount": 15, "unitLabel": "100g", "kcal100": 25, "protein100": 1.3, "carbs100": 5.8, "sugar100": 3.2, "fat100": 0.1, "fiber100": 2.5, "storage": "냉장", "isBudget": true, "tags": ["초가성비", "위건강", "포만감"]},
+      {"id": "vg-mixsalad", "brand": "유러피안 샐러드 믹스", "name": "샐러드 팩 200g", "category": "섬유질", "subCat": "믹스 샐러드·양배추", "price": 3900, "totalGrams": 200, "unitCount": 2, "unitLabel": "100g", "kcal100": 22, "protein100": 1.5, "carbs100": 3.8, "sugar100": 1.2, "fat100": 0.2, "fiber100": 2.1, "storage": "냉장", "isBudget": false, "tags": ["세척완료", "간편샐러드"]},
+      {"id": "vg-cabbage-cut", "brand": "곰곰", "name": "세척 슬라이스 양배추채 300g", "category": "섬유질", "subCat": "믹스 샐러드·양배추", "price": 2500, "totalGrams": 300, "unitCount": 3, "unitLabel": "100g", "kcal100": 25, "protein100": 1.3, "carbs100": 5.8, "sugar100": 3.2, "fat100": 0.1, "fiber100": 2.5, "storage": "냉장", "isBudget": true, "tags": ["간편채소", "양배추채"]},
+      {"id": "vg-kale-mix", "brand": "스윗밸런스", "name": "케일 시금치 샐러드 믹스 200g", "category": "섬유질", "subCat": "믹스 샐러드·양배추", "price": 4200, "totalGrams": 200, "unitCount": 2, "unitLabel": "100g", "kcal100": 35, "protein100": 3.2, "carbs100": 5.2, "sugar100": 1.0, "fat100": 0.6, "fiber100": 3.1, "storage": "냉장", "isBudget": false, "tags": ["케일", "항산화"]},
+      {"id": "vg-broccoli", "brand": "바른씨", "name": "냉동 브로콜리 1kg", "category": "섬유질", "subCat": "브로콜리·토마토·오이", "price": 4900, "totalGrams": 1000, "unitCount": 10, "unitLabel": "100g", "kcal100": 34, "protein100": 2.8, "carbs100": 6.6, "sugar100": 1.7, "fat100": 0.4, "fiber100": 2.6, "storage": "냉동", "isBudget": true, "tags": ["냉동야채", "가성비"]},
+      {"id": "vg-tomato", "brand": "GAP 국내산", "name": "대추방울토마토 1kg", "category": "섬유질", "subCat": "브로콜리·토마토·오이", "price": 8900, "totalGrams": 1000, "unitCount": 10, "unitLabel": "100g", "kcal100": 18, "protein100": 0.9, "carbs100": 3.9, "sugar100": 2.6, "fat100": 0.2, "fiber100": 1.2, "storage": "냉장", "isBudget": false, "tags": ["라이코펜", "저칼로리"]},
+      {"id": "vg-cucumber", "brand": "국내산 신선채소", "name": "백오이 5입 (약 900g)", "category": "섬유질", "subCat": "브로콜리·토마토·오이", "price": 4200, "totalGrams": 900, "unitCount": 5, "unitLabel": "1개(180g)", "kcal100": 15, "protein100": 0.7, "carbs100": 3.6, "sugar100": 1.7, "fat100": 0.1, "fiber100": 0.5, "storage": "냉장", "isBudget": true, "tags": ["수분보충", "다이어트간식"]},
+      {"id": "vg-celery", "brand": "국내산 산지직송", "name": "신선 샐러리 1봉 (약 500g)", "category": "섬유질", "subCat": "브로콜리·토마토·오이", "price": 3900, "totalGrams": 500, "unitCount": 5, "unitLabel": "100g", "kcal100": 14, "protein100": 0.7, "carbs100": 3.0, "sugar100": 1.3, "fat100": 0.2, "fiber100": 1.6, "storage": "냉장", "isBudget": true, "tags": ["저칼로리", "부기관리"]},
+      {"id": "vg-asparagus", "brand": "수입산 신선", "name": "아스파라거스 손질 400g", "category": "섬유질", "subCat": "브로콜리·토마토·오이", "price": 7900, "totalGrams": 400, "unitCount": 4, "unitLabel": "100g", "kcal100": 20, "protein100": 2.2, "carbs100": 3.9, "sugar100": 1.9, "fat100": 0.1, "fiber100": 2.1, "storage": "냉장", "isBudget": false, "tags": ["아스파라거스", "구이용"]},
+      {"id": "vg-mixedfrozen", "brand": "곰곰", "name": "냉동 혼합야채 믹스 1kg", "category": "섬유질", "subCat": "냉동 혼합야채", "price": 5500, "totalGrams": 1000, "unitCount": 10, "unitLabel": "100g", "kcal100": 45, "protein100": 2.5, "carbs100": 8.2, "sugar100": 2.2, "fat100": 0.3, "fiber100": 3.0, "storage": "냉동", "isBudget": true, "tags": ["볶음밥용", "장기보관"]},
+      {"id": "vg-spinach-frozen", "brand": "바른씨", "name": "냉동 데친 시금치 1kg", "category": "섬유질", "subCat": "냉동 혼합야채", "price": 6500, "totalGrams": 1000, "unitCount": 10, "unitLabel": "100g", "kcal100": 23, "protein100": 2.9, "carbs100": 3.6, "sugar100": 0.4, "fat100": 0.4, "fiber100": 2.2, "storage": "냉동", "isBudget": true, "tags": ["철분", "냉동시금치"]},
+      {"id": "vg-psyllium-hwan", "brand": "뉴트리디데이", "name": "차전자피 식이섬유 환 210g (30포)", "category": "섬유질", "subCat": "차전자피·식이섬유", "price": 12900, "totalGrams": 210, "unitCount": 30, "unitLabel": "1포(7g)", "kcal100": 190, "protein100": 2.0, "carbs100": 82.0, "sugar100": 0, "fat100": 0.5, "fiber100": 78.0, "storage": "상온", "isBudget": true, "tags": ["배변활동", "식이섬유"]},
+      {"id": "vg-psyllium-now", "brand": "나우푸드", "name": "실리엄 허스크 차전자피 분말 340g", "category": "섬유질", "subCat": "차전자피·식이섬유", "price": 14900, "totalGrams": 340, "unitCount": 37, "unitLabel": "1회(9g)", "kcal100": 195, "protein100": 1.5, "carbs100": 85.0, "sugar100": 0, "fat100": 0, "fiber100": 79.0, "storage": "상온", "isBudget": true, "tags": ["대용량", "차전자피"]},
+      {"id": "vg-chicory-inulin", "brand": "닥터린", "name": "치커리 식이섬유 이눌린 분말 300g", "category": "섬유질", "subCat": "차전자피·식이섬유", "price": 15900, "totalGrams": 300, "unitCount": 30, "unitLabel": "1회(10g)", "kcal100": 200, "protein100": 0, "carbs100": 90.0, "sugar100": 8.0, "fat100": 0, "fiber100": 85.0, "storage": "상온", "isBudget": false, "tags": ["장건강", "프리바이오틱스"]},
+      {"id": "sp-creatine-mypro", "brand": "마이프로틴", "name": "크레아틴 모노하이드레이트 무맛 500g", "category": "영양제", "subCat": "크레아틴", "price": 24900, "totalGrams": 500, "unitCount": 100, "unitLabel": "1회(5g)", "servingGrams": 5, "totalDays": 100, "keyIngredient": "크레아틴 5g", "kcal100": 0, "protein100": 0, "carbs100": 0, "sugar100": 0, "fat100": 0, "fiber100": 0, "storage": "상온", "isBudget": true, "tags": ["크레아틴", "근력향상"]},
+      {"id": "sp-creatine-now", "brand": "나우푸드", "name": "스포츠 크레아틴 모노하이드레이트 600g", "category": "영양제", "subCat": "크레아틴", "price": 29900, "totalGrams": 600, "unitCount": 120, "unitLabel": "1회(5g)", "servingGrams": 5, "totalDays": 120, "keyIngredient": "크레아틴 5g", "kcal100": 0, "protein100": 0, "carbs100": 0, "sugar100": 0, "fat100": 0, "fiber100": 0, "storage": "상온", "isBudget": true, "tags": ["크레아틴", "대용량"]},
+      {"id": "sp-creatine-on", "brand": "옵티멈뉴트리션", "name": "마이크로나이즈드 크레아틴 파우더 300g", "category": "영양제", "subCat": "크레아틴", "price": 22900, "totalGrams": 300, "unitCount": 60, "unitLabel": "1회(5g)", "servingGrams": 5, "totalDays": 60, "keyIngredient": "크레아틴 5g", "kcal100": 0, "protein100": 0, "carbs100": 0, "sugar100": 0, "fat100": 0, "fiber100": 0, "storage": "상온", "isBudget": false, "tags": ["크레아틴", "미세입자"]},
+      {"id": "sp-whey-on", "brand": "옵티멈뉴트리션", "name": "골드 스탠다드 웨이 2.27kg", "category": "영양제", "subCat": "단백질 파우더", "price": 99000, "totalGrams": 2270, "unitCount": 74, "unitLabel": "1회(30.4g)", "servingGrams": 30.4, "totalDays": 74, "keyIngredient": "단백질 24g", "kcal100": 394, "protein100": 78.9, "carbs100": 9.9, "sugar100": 3.3, "fat100": 4.9, "fiber100": 0, "storage": "상온", "isBudget": false, "tags": ["WPC/WPI", "인기보충제"]},
+      {"id": "sp-whey-mypro", "brand": "마이프로틴", "name": "임팩트 웨이 프로틴 2.5kg", "category": "영양제", "subCat": "단백질 파우더", "price": 69000, "totalGrams": 2500, "unitCount": 100, "unitLabel": "1회(25g)", "servingGrams": 25, "totalDays": 100, "keyIngredient": "단백질 21g", "kcal100": 412, "protein100": 82.0, "carbs100": 4.0, "sugar100": 4.0, "fat100": 7.5, "fiber100": 0, "storage": "상온", "isBudget": true, "tags": ["WPC", "가성비웨이"]},
+      {"id": "sp-whey-syntha", "brand": "BSN", "name": "신타-6 초콜릿 밀크쉐이크 2.27kg", "category": "영양제", "subCat": "단백질 파우더", "price": 82900, "totalGrams": 2270, "unitCount": 48, "unitLabel": "1회(47g)", "servingGrams": 47, "totalDays": 48, "keyIngredient": "단백질 22g", "kcal100": 425, "protein100": 46.8, "carbs100": 31.9, "sugar100": 4.2, "fat100": 12.7, "fiber100": 2.1, "storage": "상온", "isBudget": false, "tags": ["복합단백질", "맛보장"]},
+      {"id": "sp-multi-thor", "brand": "고려은단", "name": "멀티비타민 올인원 60정", "category": "영양제", "subCat": "종합비타민·미네랄", "price": 18900, "totalGrams": 60, "unitCount": 60, "unitLabel": "1일(1정)", "servingGrams": 1, "totalDays": 60, "keyIngredient": "비타민·미네랄 23종", "kcal100": 0, "protein100": 0, "carbs100": 0, "sugar100": 0, "fat100": 0, "fiber100": 0, "storage": "상온", "isBudget": true, "tags": ["종합비타민", "기초영양"]},
+      {"id": "sp-mag-now", "brand": "나우푸드", "name": "마그네슘 400mg 180캡슐", "category": "영양제", "subCat": "종합비타민·미네랄", "price": 19800, "totalGrams": 180, "unitCount": 180, "unitLabel": "1일(1캡슐)", "servingGrams": 1, "totalDays": 180, "keyIngredient": "마그네슘 400mg", "kcal100": 0, "protein100": 0, "carbs100": 0, "sugar100": 0, "fat100": 0, "fiber100": 0, "storage": "상온", "isBudget": true, "tags": ["마그네슘", "수면·회복"]},
+      {"id": "sp-multi-centrum", "brand": "센트룸", "name": "맨 멀티비타민 미네랄 50정", "category": "영양제", "subCat": "종합비타민·미네랄", "price": 21500, "totalGrams": 50, "unitCount": 50, "unitLabel": "1일(1정)", "servingGrams": 1, "totalDays": 50, "keyIngredient": "비타민·미네랄 22종", "kcal100": 0, "protein100": 0, "carbs100": 0, "sugar100": 0, "fat100": 0, "fiber100": 0, "storage": "상온", "isBudget": false, "tags": ["종합비타민", "활력"]},
+      {"id": "sp-omega-sports", "brand": "스포츠리서치", "name": "트리플 스트렝스 오메가3 150소프트젤", "category": "영양제", "subCat": "오메가3·관절", "price": 41900, "totalGrams": 150, "unitCount": 150, "unitLabel": "1일(1캡슐)", "servingGrams": 1, "totalDays": 150, "keyIngredient": "EPA+DHA 950mg", "kcal100": 0, "protein100": 0, "carbs100": 0, "sugar100": 0, "fat100": 0, "fiber100": 0, "storage": "상온", "isBudget": true, "tags": ["오메가3", "혈행개선"]},
+      {"id": "sp-msm-now", "brand": "나우푸드", "name": "MSM 1000mg 240캡슐", "category": "영양제", "subCat": "오메가3·관절", "price": 21900, "totalGrams": 240, "unitCount": 120, "unitLabel": "1일(2캡슐)", "servingGrams": 2, "totalDays": 120, "keyIngredient": "MSM 2000mg", "kcal100": 0, "protein100": 0, "carbs100": 0, "sugar100": 0, "fat100": 0, "fiber100": 0, "storage": "상온", "isBudget": true, "tags": ["관절케어", "MSM"]},
+      {"id": "sp-omega-jarrow", "brand": "자로우포뮬러스", "name": "EPA-DHA 밸런스 240소프트젤", "category": "영양제", "subCat": "오메가3·관절", "price": 38900, "totalGrams": 240, "unitCount": 120, "unitLabel": "1일(2캡슐)", "servingGrams": 2, "totalDays": 120, "keyIngredient": "EPA+DHA 1200mg", "kcal100": 0, "protein100": 0, "carbs100": 0, "sugar100": 0, "fat100": 0, "fiber100": 0, "storage": "상온", "isBudget": true, "tags": ["오메가3", "대용량"]},
+      {"id": "sp-arg-now", "brand": "나우푸드", "name": "L-아르기닌 1000mg 120정", "category": "영양제", "subCat": "부스터·아르기닌", "price": 21900, "totalGrams": 120, "unitCount": 60, "unitLabel": "1일(2정)", "servingGrams": 2, "totalDays": 60, "keyIngredient": "아르기닌 2000mg", "kcal100": 0, "protein100": 0, "carbs100": 0, "sugar100": 0, "fat100": 0, "fiber100": 0, "storage": "상온", "isBudget": true, "tags": ["아르기닌", "운동전"]},
+      {"id": "sp-booster-c4", "brand": "셀루코어", "name": "C4 오리지널 프리워크아웃 30회분", "category": "영양제", "subCat": "부스터·아르기닌", "price": 36900, "totalGrams": 195, "unitCount": 30, "unitLabel": "1회(6.5g)", "servingGrams": 6.5, "totalDays": 30, "keyIngredient": "카페인·베타알라닌", "kcal100": 0, "protein100": 0, "carbs100": 0, "sugar100": 0, "fat100": 0, "fiber100": 0, "storage": "상온", "isBudget": false, "tags": ["부스터", "프리워크아웃"]},
+      {"id": "sp-arg-liquid", "brand": "익스트림", "name": "블랙마카 아르기닌 6000 액상 15포", "category": "영양제", "subCat": "부스터·아르기닌", "price": 26900, "totalGrams": 300, "unitCount": 15, "unitLabel": "1포(20ml)", "servingGrams": 20, "totalDays": 15, "keyIngredient": "아르기닌 6000mg", "kcal100": 0, "protein100": 0, "carbs100": 0, "sugar100": 0, "fat100": 0, "fiber100": 0, "storage": "상온", "isBudget": false, "tags": ["고함량", "액상아르기닌"]},
+      {"id": "sp-fiber-lacto", "brand": "종근당건강", "name": "락토핏 골드 유산균 50포", "category": "영양제", "subCat": "유산균·비타민D", "price": 13900, "totalGrams": 100, "unitCount": 50, "unitLabel": "1일(1포)", "servingGrams": 2, "totalDays": 50, "keyIngredient": "프로바이오틱스 20억", "kcal100": 0, "protein100": 0, "carbs100": 0, "sugar100": 0, "fat100": 0, "fiber100": 0, "storage": "상온", "isBudget": true, "tags": ["유산균", "장건강"]},
+      {"id": "sp-vitd-now", "brand": "나우푸드", "name": "비타민D-3 2000IU 240소프트젤", "category": "영양제", "subCat": "유산균·비타민D", "price": 11900, "totalGrams": 240, "unitCount": 240, "unitLabel": "1일(1캡슐)", "servingGrams": 1, "totalDays": 240, "keyIngredient": "비타민D3 2000IU", "kcal100": 0, "protein100": 0, "carbs100": 0, "sugar100": 0, "fat100": 0, "fiber100": 0, "storage": "상온", "isBudget": true, "tags": ["비타민D", "면역·뼈"]},
+      {"id": "sp-lacto-denps", "brand": "덴프스", "name": "덴마크 유산균이야기 60캡슐", "category": "영양제", "subCat": "유산균·비타민D", "price": 29900, "totalGrams": 60, "unitCount": 60, "unitLabel": "1일(1캡슐)", "servingGrams": 1, "totalDays": 60, "keyIngredient": "LGG 유산균 100억", "kcal100": 0, "protein100": 0, "carbs100": 0, "sugar100": 0, "fat100": 0, "fiber100": 0, "storage": "상온", "isBudget": false, "tags": ["유산균", "프리미엄"]},
+      {"id": "sn-bar-quest", "brand": "퀘스트뉴트리션", "name": "프로틴바 초코칩 쿠키도우 60g×12개", "category": "건강간식", "subCat": "프로틴바", "price": 36900, "totalGrams": 720, "unitCount": 12, "unitLabel": "1개(60g)", "kcal100": 333, "protein100": 35.0, "carbs100": 35.0, "sugar100": 1.7, "fat100": 15.0, "fiber100": 20.0, "storage": "상온", "isBudget": false, "tags": ["저당", "21g단백질", "프로틴바"]},
+      {"id": "sn-bar-dryou", "brand": "오리온 닥터유", "name": "단백질바 50g×12개", "category": "건강간식", "subCat": "프로틴바", "price": 13900, "totalGrams": 600, "unitCount": 12, "unitLabel": "1개(50g)", "kcal100": 470, "protein100": 24.0, "carbs100": 38.0, "sugar100": 18.0, "fat100": 26.0, "fiber100": 4.0, "storage": "상온", "isBudget": true, "tags": ["가성비", "견과프로틴바"]},
+      {"id": "sn-bar-mypro", "brand": "마이프로틴", "name": "임팩트 프로틴바 64g×12개", "category": "건강간식", "subCat": "프로틴바", "price": 28900, "totalGrams": 768, "unitCount": 12, "unitLabel": "1개(64g)", "kcal100": 350, "protein100": 31.2, "carbs100": 31.2, "sugar100": 3.1, "fat100": 12.5, "fiber100": 10.9, "storage": "상온", "isBudget": true, "tags": ["저당", "20g단백질"]},
+      {"id": "sn-zero-coke", "brand": "코카콜라", "name": "제로 슈거 355ml×24캔", "category": "건강간식", "subCat": "제로음료·간식", "price": 19900, "totalGrams": 8520, "unitCount": 24, "unitLabel": "1캔(355ml)", "kcal100": 0, "protein100": 0, "carbs100": 0, "sugar100": 0, "fat100": 0, "fiber100": 0, "storage": "상온", "isBudget": true, "tags": ["제로칼로리", "탄산음료"]},
+      {"id": "sn-zero-pepsi", "brand": "롯데칠성", "name": "펩시 제로 슈거 라임향 355ml×24캔", "category": "건강간식", "subCat": "제로음료·간식", "price": 17900, "totalGrams": 8520, "unitCount": 24, "unitLabel": "1캔(355ml)", "kcal100": 0, "protein100": 0, "carbs100": 0, "sugar100": 0, "fat100": 0, "fiber100": 0, "storage": "상온", "isBudget": true, "tags": ["제로칼로리", "라임향"]},
+      {"id": "sn-zero-konjac", "brand": "닥터리브", "name": "곤약젤리 복숭아맛 150ml×10팩", "category": "건강간식", "subCat": "제로음료·간식", "price": 9900, "totalGrams": 1500, "unitCount": 10, "unitLabel": "1팩(150ml)", "kcal100": 4, "protein100": 0, "carbs100": 2.5, "sugar100": 0, "fat100": 0, "fiber100": 1.2, "storage": "상온", "isBudget": true, "tags": ["무당", "포만감간식"]},
+      {"id": "sn-chip-harim", "brand": "하림", "name": "피플러스 닭가슴살칩 30g×6봉", "category": "건강간식", "subCat": "닭가슴살 칩·육포", "price": 13900, "totalGrams": 180, "unitCount": 6, "unitLabel": "1봉(30g)", "kcal100": 380, "protein100": 40.0, "carbs100": 35.0, "sugar100": 3.0, "fat100": 8.0, "fiber100": 1.0, "storage": "상온", "isBudget": false, "tags": ["바삭한간식", "고단백"]},
+      {"id": "sn-jerky-masitdak", "brand": "맛있닭", "name": "소프트 닭가슴살 육포 30g×10팩", "category": "건강간식", "subCat": "닭가슴살 칩·육포", "price": 18900, "totalGrams": 300, "unitCount": 10, "unitLabel": "1팩(30g)", "kcal100": 290, "protein100": 53.0, "carbs100": 10.0, "sugar100": 3.5, "fat100": 4.0, "fiber100": 0, "storage": "상온", "isBudget": true, "tags": ["육포", "휴대용단백질"]},
+      {"id": "sn-jerky-imdak", "brand": "아임닭", "name": "바삭한 닭가슴살 스낵 30g×10봉", "category": "건강간식", "subCat": "닭가슴살 칩·육포", "price": 19900, "totalGrams": 300, "unitCount": 10, "unitLabel": "1봉(30g)", "kcal100": 370, "protein100": 42.0, "carbs100": 34.0, "sugar100": 4.0, "fat100": 7.0, "fiber100": 1.5, "storage": "상온", "isBudget": false, "tags": ["과자대용", "저지방"]},
+      {"id": "sn-cookie-lenny", "brand": "레니앤래리", "name": "컴플릿 프로틴 쿠키 초코칩 113g×6개", "category": "건강간식", "subCat": "고단백 요거트·쿠키", "price": 21900, "totalGrams": 678, "unitCount": 6, "unitLabel": "1개(113g)", "kcal100": 370, "protein100": 14.2, "carbs100": 49.5, "sugar100": 19.0, "fat100": 11.5, "fiber100": 8.8, "storage": "상온", "isBudget": false, "tags": ["비건쿠키", "16g단백질"]},
+      {"id": "sn-cookie-quest", "brand": "퀘스트뉴트리션", "name": "프로틴 쿠키 초콜릿칩 59g×6개", "category": "건강간식", "subCat": "고단백 요거트·쿠키", "price": 19900, "totalGrams": 354, "unitCount": 6, "unitLabel": "1개(59g)", "kcal100": 423, "protein100": 25.4, "carbs100": 32.2, "sugar100": 1.7, "fat100": 28.8, "fiber100": 15.2, "storage": "상온", "isBudget": false, "tags": ["저당쿠키", "15g단백질"]},
+      {"id": "sn-yog-yoplait", "brand": "빙그레", "name": "요플레 프로틴 플레인 150g×12개", "category": "건강간식", "subCat": "고단백 요거트·쿠키", "price": 14900, "totalGrams": 1800, "unitCount": 12, "unitLabel": "1개(150g)", "kcal100": 68, "protein100": 5.3, "carbs100": 7.5, "sugar100": 4.2, "fat100": 1.5, "fiber100": 0, "storage": "냉장", "isBudget": true, "tags": ["간편요거트", "8g단백질"]},
     ];
 
     const CATEGORIES = [
       '전체',
-      '닭가슴살',
-      '신선 채소·샐러드',
-      '계란·난백',
-      '그릭요거트·유제품',
-      '참치·해산물·육류',
-      '탄수화물·간편식',
-      'RTD 단백질 음료'
+      '탄수화물',
+      '단백질',
+      '지방',
+      '섬유질',
+      '영양제',
+      '건강간식'
     ];
+
+    const SUB_CATS = {
+      '탄수화물': ['전체', '오트밀', '고구마', '현미·잡곡밥', '통밀빵·바나나·감자'],
+      '단백질': ['전체', '닭가슴살', '계란·난백', '소고기·육류', '참치·해산물', '그릭요거트·두부', 'RTD 음료'],
+      '지방': ['전체', '견과류', '땅콩버터', '올리브·MCT오일', '아보카도·씨앗'],
+      '섬유질': ['전체', '믹스 샐러드·양배추', '브로콜리·토마토·오이', '냉동 혼합야채', '차전자피·식이섬유'],
+      '영양제': ['전체', '크레아틴', '단백질 파우더', '종합비타민·미네랄', '오메가3·관절', '부스터·아르기닌', '유산균·비타민D'],
+      '건강간식': ['전체', '프로틴바', '제로음료·간식', '닭가슴살 칩·육포', '고단백 요거트·쿠키']
+    };
 
     const PRESETS = {
       bulk: [
@@ -1928,7 +1803,7 @@
       { id: 'hg-chindip', brand: '반석스포츠급', name: '멀티 치닝디핑 (턱걸이·딥스)', price: 119000, noise: '조용함', widthCm: 75, foldable: false, note: '높이조절 가능 · 참고 기준가', tags: ['상체', '맨몸운동', '가성비'] },
       { id: 'hg-dumbbell', brand: '누오벨/보플렉스급', name: '무게조절식 덤벨 24kg×2개 세트', price: 329000, noise: '매트필수', widthCm: 45, foldable: false, note: '원터치 다이얼 2.5~24kg · 참고 기준가', tags: ['프리웨이트', '공간절약'] },
       { id: 'hg-halfrack', brand: 'CNK/멜킨급', name: '가정용 하프랙 · 스쿼트랙 프레임', price: 460000, noise: '매트필수', widthCm: 120, foldable: false, note: '바벨·원판 별매 · 참고 기준가', tags: ['3대운동', '고중량', '홈짐완성'] },
-      { id: 'hg-treadmill', brand: '국내 가정용', name: '모터형 접이식 런닝머신 (12km/h)', price: 649000, noise: '매트필수', widthCm: 78, foldable: true, note: '충격흡수 쿠션 탑재 · 참고 기준가', tags: ['러닝', '유산소', '고단가'] },
+      { id: 'hg-treadmill', brand: '국내 가정용', name: '모터형 접이식 런닝머신 (12km/h)', price: 649000, noise: '매트필수', widthCm: 78, foldable: true, note: '충격흡수 쿠션 탑재 · 참고 기준가', tags: ['러닝', '유산소', '프리미엄'] },
       { id: 'hg-bench', brand: '인클라인 벤치', name: '각도조절 접이식 웨이트 벤치', price: 139000, noise: '보통', widthCm: 42, foldable: true, note: '하중 300kg 참고 · 참고 기준가', tags: ['덤벨조합', '접이식'] },
       { id: 'hg-rower', brand: '워터/마그네틱급', name: '접이식 마그네틱 로잉머신', price: 399000, noise: '보통', widthCm: 52, foldable: true, note: '전신 유산소 · 참고 기준가', tags: ['전신운동', '칼로리소모'] },
       { id: 'hg-matset', brand: '홈트 기본세트', name: '층간소음 고밀도 매트 20mm + 풀업밴드', price: 69000, noise: '조용함', widthCm: 60, foldable: true, note: '입문 필수 구성 · 참고 기준가', tags: ['입문용', '소음방지'] }
@@ -1958,14 +1833,49 @@
       { id: 'nu-eaa', brand: '해외 직구', name: 'EAA/BCAA 인트라워크아웃 500g (40회분)', category: '직구 영양제', price: 34900, days: 40, subDiscount: 15, unitDesc: '운동 중 1스쿱', note: '수분·아미노산 보충 · 참고 기준가' }
     ];
 
+    // Curated Supplement Stack Recommendations (4 goal-based stacks)
+    const SUPP_STACKS = [
+      {
+        id: 'stack-starter',
+        title: '입문 · 기초 건강 조합',
+        badge: '입문 추천',
+        badgeCls: 'bg-blue-600 text-white',
+        synergy: '식단만으로 놓치기 쉬운 비타민·미네랄과 혈행·수면 회복을 하루 3가지 기본템으로 탄탄히 채웁니다.',
+        itemIds: ['sp-multi-thor', 'sp-omega-sports', 'sp-mag-now']
+      },
+      {
+        id: 'stack-muscle',
+        title: '근성장 · 퍼포먼스 조합',
+        badge: '근력·벌크',
+        badgeCls: 'bg-emerald-600 text-white',
+        synergy: '단백질 합성에 필요한 아미노산(웨이) + 근력 출력(크레아틴) + 운동 전 혈류·펌핑(아르기닌)을 묶은 정석 조합입니다.',
+        itemIds: ['sp-creatine-mypro', 'sp-whey-mypro', 'sp-arg-now']
+      },
+      {
+        id: 'stack-diet',
+        title: '다이어트 · 체지방 관리 조합',
+        badge: '감량 루틴',
+        badgeCls: 'bg-rose-600 text-white',
+        synergy: '열량 제한 중 부족해지기 쉬운 단백질과 기초 영양소를 보충하고, 유산균으로 장 환경까지 함께 관리합니다.',
+        itemIds: ['sp-whey-on', 'sp-multi-centrum', 'sp-fiber-lacto']
+      },
+      {
+        id: 'stack-recovery',
+        title: '관절 · 회복 · 피로 관리 조합',
+        badge: '회복 케어',
+        badgeCls: 'bg-amber-600 text-white',
+        synergy: '고중량 훈련이나 잦은 유산소 후 부담을 줄이기 위해 오메가3·MSM·마그네슘을 조합해 회복 컨디션을 돕습니다.',
+        itemIds: ['sp-omega-sports', 'sp-mag-now', 'sp-msm-now']
+      }
+    ];
+
     const CATEGORY_COLORS = {
-      '닭가슴살': { bg: '#dcfce7', text: '#166534', bar: '#16a34a' },
-      '신선 채소·샐러드': { bg: '#ecfccb', text: '#3f6212', bar: '#65a30d' },
-      '계란·난백': { bg: '#fef3c7', text: '#92400e', bar: '#d97706' },
-      '그릭요거트·유제품': { bg: '#e0f2fe', text: '#075985', bar: '#0284c7' },
-      '참치·해산물·육류': { bg: '#ffe4e6', text: '#9f1239', bar: '#e11d48' },
-      '탄수화물·간편식': { bg: '#f3e8ff', text: '#6b21a8', bar: '#9333ea' },
-      'RTD 단백질 음료': { bg: '#dbeafe', text: '#1e40af', bar: '#2563eb' }
+      '탄수화물': { bg: '#f3e8ff', text: '#6b21a8', bar: '#9333ea' },
+      '단백질': { bg: '#dbeafe', text: '#1e40af', bar: '#1d63f0' },
+      '지방': { bg: '#fef3c7', text: '#92400e', bar: '#d97706' },
+      '섬유질': { bg: '#ecfccb', text: '#3f6212', bar: '#65a30d' },
+      '영양제': { bg: '#ccfbf1', text: '#0f766e', bar: '#0d9488' },
+      '건강간식': { bg: '#ffe4e6', text: '#9f1239', bar: '#e11d48' }
     };
 
     // App State
@@ -2003,7 +1913,8 @@
       groceryPriceCap: 2500,
       hgBudgetCap: 700000,
       hgWidthCap: 130,
-      heroSlide: 0
+      heroSlide: 0,
+      suppSub: '전체'
     };
 
     // Load saved alerts/cart/favorites/leads safely
@@ -2062,34 +1973,207 @@
       };
     }
 
-    // Clean shopping search query & affiliate-ready URL builders
+    // Exact shopping search query (always preserves brand + product name + capacity/pack spec)
     function buildSearchQuery(brand, name) {
-      const skipBrands = ['일반 식품', '국내산 산지직송', '국내산 신선채소', '냉장 소고기', '냉동 군고구마', '냉동 야채믹스', '유러피안 샐러드', 'GAP 국내산', '해외 직구 인기', '해외 직구', '국내/직구', '정기 식단 도시락', '국내 가정용', '인클라인 벤치', '홈트 기본세트', '직접 입력'];
-      const cleanBrand = (!brand || skipBrands.includes(brand) || brand.endsWith('급')) ? '' : brand;
-      const cleanName = (name || '')
-        .replace(/\(약 [^)]+\)/g, '')
-        .replace(/\([^)]*팩[^)]*\)/g, '')
-        .replace(/×\d+[^\s]*/g, '')
+      const placeholderOnly = new Set(['직접 입력', '일반 식품']);
+      const rawBrand = (brand || '').trim();
+      const rawName = (name || '').trim();
+      // Always keep real brand/company name (avoid duplicating if already inside product name)
+      const useBrand = rawBrand && !placeholderOnly.has(rawBrand) && !rawName.toLowerCase().includes(rawBrand.toLowerCase())
+        ? rawBrand.replace(/급$/g, '')
+        : '';
+      // Normalize multiplication symbol for cleaner search matching while keeping full size/pack counts
+      const normName = rawName
+        .replace(/×/g, ' ')
+        .replace(/[()]/g, ' ')
         .replace(/\s+/g, ' ')
         .trim();
-      return `${cleanBrand} ${cleanName}`.trim() || name;
+      return `${useBrand} ${normName}`.replace(/\s+/g, ' ').trim() || rawName;
     }
 
-    function getCoupangUrl(item) {
-      if (item && item.affiliateUrl && typeof item.affiliateUrl === 'string' && item.affiliateUrl.trim()) {
+    // Platform-specific lowest price comparison engine (coupang / naver / kurly / official / ssg)
+    const PLATFORM_META = {
+      coupang: {
+        key: 'coupang',
+        label: '쿠팡',
+        short: '쿠팡',
+        btnCls: 'bg-[#1d63f0] hover:bg-[#154cc2] text-white',
+        badgeCls: 'bg-blue-50 text-[#1d63f0] border-blue-200',
+        dotColor: '#1d63f0'
+      },
+      naver: {
+        key: 'naver',
+        label: '네이버쇼핑',
+        short: '네이버',
+        btnCls: 'bg-[#03C75A] hover:bg-[#02ab4d] text-white',
+        badgeCls: 'bg-[#03C75A]/10 text-[#028a3f] border-[#03C75A]/30',
+        dotColor: '#03C75A'
+      },
+      kurly: {
+        key: 'kurly',
+        label: '마켓컬리',
+        short: '컬리',
+        btnCls: 'bg-[#5F0080] hover:bg-[#4c0066] text-white',
+        badgeCls: 'bg-[#5F0080]/10 text-[#5F0080] border-[#5F0080]/25',
+        dotColor: '#5F0080'
+      },
+      official: {
+        key: 'official',
+        label: '공식몰',
+        short: '공식몰',
+        btnCls: 'bg-[#0b1630] hover:bg-slate-800 text-white',
+        badgeCls: 'bg-slate-100 text-slate-800 border-slate-300',
+        dotColor: '#0b1630'
+      },
+      ssg: {
+        key: 'ssg',
+        label: 'SSG',
+        short: 'SSG',
+        btnCls: 'bg-[#ff5b52] hover:bg-[#e54941] text-white',
+        badgeCls: 'bg-red-50 text-red-700 border-red-200',
+        dotColor: '#ff5b52'
+      }
+    };
+
+    function stableHash(str) {
+      let h = 2166136261;
+      for (let i = 0; i < str.length; i++) {
+        h ^= str.charCodeAt(i);
+        h = Math.imul(h, 16777619);
+      }
+      return Math.abs(h);
+    }
+
+    function buildPlatformSearchUrl(platform, item) {
+      const q = buildSearchQuery(item.brand, item.name);
+      const eq = encodeURIComponent(q);
+      if (platform === 'naver') return `https://search.shopping.naver.com/search/all?query=${eq}`;
+      if (platform === 'kurly') return `https://www.kurly.com/search?sword=${eq}`;
+      if (platform === 'ssg') return `https://www.ssg.com/search.ssg?query=${eq}`;
+      if (platform === 'official') return `https://search.shopping.naver.com/search/all?query=${encodeURIComponent(q + ' 공식몰')}`;
+      return `https://www.coupang.com/np/search?q=${eq}`;
+    }
+
+    function ensureItemOffers(item, kind = 'grocery') {
+      if (!item) return [];
+      if (Array.isArray(item.offers) && item.offers.length > 0) {
+        const sorted = [...item.offers]
+          .filter(o => o && o.platform && isFinite(Number(o.price)) && Number(o.price) > 0)
+          .map(o => ({ ...o, price: Math.round(Number(o.price)) }))
+          .sort((a, b) => a.price - b.price);
+        if (sorted.length > 0) {
+          item.offers = sorted;
+          return sorted;
+        }
+      }
+      const base = Math.max(100, Math.round(Number(item.price) || 0));
+      const h = stableHash(String(item.id || item.name || 'item'));
+      const pool = kind === 'homegym'
+        ? ['coupang', 'naver', 'official']
+        : kind === 'nutrition'
+        ? ['coupang', 'naver', 'kurly']
+        : ['coupang', 'naver', 'kurly'];
+      const winIdx = h % pool.length;
+      const ordered = [pool[winIdx], ...pool.filter((_, i) => i !== winIdx)];
+      const step = base >= 50000 ? 1000 : 100;
+      const bump2 = Math.max(step, Math.round((base * (0.03 + (h % 5) * 0.01)) / step) * step);
+      const bump3 = Math.max(bump2 + step, Math.round((base * (0.07 + (h % 5) * 0.012)) / step) * step);
+      item.offers = [
+        { platform: ordered[0], price: base },
+        { platform: ordered[1], price: base + bump2 },
+        { platform: ordered[2], price: base + bump3 }
+      ];
+      return item.offers;
+    }
+
+    function getSortedOffers(item, kind = 'grocery') {
+      const offers = ensureItemOffers(item, kind);
+      return [...offers].sort((a, b) => a.price - b.price);
+    }
+
+    function getLowestOffer(item, kind = 'grocery') {
+      const sorted = getSortedOffers(item, kind);
+      return sorted[0];
+    }
+
+    function getOfferUrl(item, offer) {
+      const pKey = (offer && offer.platform) || 'coupang';
+      // 1) Platform-specific affiliate link map (data/affiliate_links.json object format)
+      if (item && item.affiliateLinks && typeof item.affiliateLinks === 'object') {
+        const direct = item.affiliateLinks[pKey];
+        if (typeof direct === 'string' && direct.trim().startsWith('http')) {
+          return direct.trim();
+        }
+      }
+      // 2) Offer-level explicit URL (from live data/prices.json)
+      if (offer && typeof offer.url === 'string' && offer.url.trim().startsWith('http')) {
+        return offer.url.trim();
+      }
+      // 3) Legacy single affiliateUrl (backward compat for Coupang Partners)
+      if (pKey === 'coupang' && item && typeof item.affiliateUrl === 'string' && item.affiliateUrl.trim().startsWith('http')) {
         return item.affiliateUrl.trim();
       }
-      const q = buildSearchQuery(item.brand, item.name);
-      return `https://www.coupang.com/np/search?q=${encodeURIComponent(q)}`;
+      // 4) Exact brand + product + spec search URL on the winning platform
+      return buildPlatformSearchUrl(pKey, item);
     }
 
+    function isOfferAffiliated(item, offer) {
+      const pKey = (offer && offer.platform) || 'coupang';
+      if (item && item.affiliateLinks && typeof item.affiliateLinks[pKey] === 'string' && item.affiliateLinks[pKey].trim().startsWith('http')) {
+        return true;
+      }
+      return pKey === 'coupang' && item && typeof item.affiliateUrl === 'string' && item.affiliateUrl.trim().startsWith('http');
+    }
+
+    function renderLowestOfferBtn(item, kind = 'grocery', mode = 'card') {
+      const best = getLowestOffer(item, kind);
+      const meta = PLATFORM_META[best.platform] || PLATFORM_META.coupang;
+      const url = getOfferUrl(item, best);
+      const priceText = `₩${fmtWon(best.price)}`;
+      if (mode === 'table') {
+        return `<a href="${url}" target="_blank" rel="noopener noreferrer" title="${meta.label} 최저가 이동 (${priceText})" class="px-2.5 py-1.5 rounded-lg ${meta.btnCls} text-[11px] font-bold inline-flex items-center gap-1 whitespace-nowrap transition shadow-sm">${meta.short} ${priceText}</a>`;
+      }
+      if (mode === 'stack') {
+        return `<a href="${url}" target="_blank" rel="noopener noreferrer" title="${meta.label} 최저가 이동" class="px-2.5 py-1.5 rounded-lg ${meta.btnCls} text-[10px] font-extrabold inline-flex items-center gap-1 whitespace-nowrap transition shadow-sm">${meta.short} 최저가 ${priceText}</a>`;
+      }
+      if (mode === 'modal') {
+        return `<a href="${url}" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl ${meta.btnCls} text-xs font-extrabold inline-flex items-center gap-1.5 whitespace-nowrap transition shadow-sm">${meta.short} 최저가 ${priceText}<i data-lucide="external-link" class="w-3.5 h-3.5"></i></a>`;
+      }
+      return `<a href="${url}" target="_blank" rel="noopener noreferrer" class="flex-1 py-2 px-2.5 rounded-lg ${meta.btnCls} text-[11px] sm:text-xs font-extrabold inline-flex items-center justify-center gap-1 whitespace-nowrap transition shadow-sm">${meta.short} 최저가 ${priceText}</a>`;
+    }
+
+    function renderPlatformCompareBar(item, kind = 'grocery') {
+      const sorted = getSortedOffers(item, kind);
+      const minPrice = sorted[0].price;
+      return sorted.map((off, i) => {
+        const meta = PLATFORM_META[off.platform] || PLATFORM_META.coupang;
+        const diff = off.price - minPrice;
+        const url = getOfferUrl(item, off);
+        if (i === 0) {
+          return `<a href="${url}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-2 py-1 rounded-lg border text-[10px] font-extrabold ${meta.badgeCls} hover:opacity-85 transition">
+            <span>1위 ${meta.short}</span>
+            <span class="tabular-nums">₩${fmtWon(off.price)}</span>
+            <span class="px-1 py-0.2 rounded bg-white/80 text-[9px]">최저가</span>
+          </a>`;
+        }
+        return `<a href="${url}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-2 py-1 rounded-lg border border-slate-200 bg-slate-50 text-slate-600 text-[10px] font-semibold hover:bg-slate-100 transition">
+          <span>${meta.short}</span>
+          <span class="tabular-nums">₩${fmtWon(off.price)}</span>
+          <span class="text-slate-400 tabular-nums">(+₩${fmtWon(diff)})</span>
+        </a>`;
+      }).join('');
+    }
+
+    // Legacy compatibility helpers (still resolve via winning/specific platform)
+    function getCoupangUrl(item) {
+      return getOfferUrl(item, { platform: 'coupang' });
+    }
     function getNaverUrl(item) {
-      const q = buildSearchQuery(item.brand, item.name);
-      return `https://search.shopping.naver.com/search/all?query=${encodeURIComponent(q)}`;
+      return getOfferUrl(item, { platform: 'naver' });
     }
 
-    // TOP 5 ranking & rationale engine (auto-reflects live data/prices.json & data/affiliate_links.json)
-    function getTop5List(type, cat) {
+    // Strict category & subCat comparison engine (ZERO cross-category contamination)
+    function getTop5List(type, cat, subCat = '') {
       if (type === 'homegym') {
         return [...HOMEGYM_ITEMS]
           .sort((a, b) => a.price - b.price)
@@ -2097,43 +2181,49 @@
       }
       if (type === 'nutrition') {
         const pool = NUTRITION_ITEMS.filter(x => x.category === cat);
-        const src = pool.length >= 3 ? pool : NUTRITION_ITEMS;
-        return [...src]
+        return [...pool]
           .map(x => ({ ...x, dailyCost: x.price / x.days, subDaily: (x.price / x.days) * (1 - x.subDiscount / 100) }))
           .sort((a, b) => a.subDaily - b.subDaily)
           .slice(0, 5);
       }
-      // grocery
-      const pool = state.products.map(computeMetrics).filter(x => x.category === cat);
-      const src = pool.length >= 3 ? pool : state.products.map(computeMetrics);
-      if (cat === '신선 채소·샐러드') {
-        return [...src].sort((a, b) => a.pricePer100g - b.pricePer100g || b.fiber100 - a.fiber100).slice(0, 5);
+      // grocery — STRICT exact category match (and exact subCat match for 영양제)
+      let pool = state.products.map(computeMetrics).filter(x => x.category === cat);
+      if (subCat && subCat !== '전체') {
+        pool = pool.filter(x => (x.subCat || '') === subCat);
       }
-      if (cat === '탄수화물·간편식') {
-        return [...src].sort((a, b) => b.fiber100 - a.fiber100 || a.pricePer100g - b.pricePer100g).slice(0, 5);
+      if (cat === '영양제') {
+        return [...pool].sort((a, b) => a.pricePerUnit - b.pricePerUnit).slice(0, 5);
       }
-      return [...src].sort((a, b) => (a.pricePer10gProtein ?? 999999) - (b.pricePer10gProtein ?? 999999)).slice(0, 5);
+      if (cat === '섬유질') {
+        return [...pool].sort((a, b) => a.pricePer100g - b.pricePer100g || b.fiber100 - a.fiber100).slice(0, 5);
+      }
+      if (cat === '탄수화물' || cat === '지방' || cat === '건강간식') {
+        return [...pool].sort((a, b) => b.fiber100 - a.fiber100 || a.pricePer100g - b.pricePer100g).slice(0, 5);
+      }
+      return [...pool].sort((a, b) => (a.pricePer10gProtein ?? 999999) - (b.pricePer10gProtein ?? 999999)).slice(0, 5);
     }
 
     function getTop5ShortMetric(type, item) {
       if (type === 'homegym') return `${fmtWon(item.price)}원`;
       if (type === 'nutrition') return `구독 ${fmtWon(item.subDaily)}원/일`;
-      if (item.category === '신선 채소·샐러드' || item.category === '탄수화물·간편식') return `${fmtWon(item.pricePer100g)}원/100g`;
+      if (item.category === '영양제') return `${fmtWon(item.pricePerUnit)}원/일`;
+      if (item.category === '건강간식') return `${fmtWon(item.price / Math.max(1, item.unitCount))}원/개`;
+      if (item.category === '섬유질' || item.category === '탄수화물' || item.category === '지방') return `${fmtWon(item.pricePer100g)}원/100g`;
       return item.pricePer10gProtein !== null ? `${fmtWon(item.pricePer10gProtein)}원/10g` : `${fmtWon(item.pricePer100g)}원/100g`;
     }
 
-    function buildMiniTop5Html(type, cat, focusId) {
-      const top = getTop5List(type, cat).slice(0, 3);
+    function buildMiniTop5Html(type, cat, focusId, subCat = '') {
+      const top = getTop5List(type, cat, subCat).slice(0, 3);
       return top.map((it, idx) => {
         const isMe = it.id === focusId;
         const label = (it.name || '').length > 15 ? it.name.slice(0, 15) + '…' : it.name;
         return `
-          <button type="button" data-top5-type="${type}" data-top5-cat="${cat}" data-top5-focus="${it.id}" class="top5-open-btn w-full flex items-center justify-between gap-2 text-left text-[11px] px-1.5 py-1 rounded transition ${isMe ? 'bg-emerald-50 text-emerald-900 font-bold' : 'hover:bg-white text-slate-600'}">
+          <button type="button" data-top5-type="${type}" data-top5-cat="${cat}" data-top5-sub="${it.subCat || subCat || ''}" data-top5-focus="${it.id}" class="top5-open-btn w-full flex items-center justify-between gap-2 text-left text-[11px] px-1.5 py-1 rounded transition ${isMe ? 'bg-[#edf3ff] text-[#0b1630] font-bold' : 'hover:bg-white text-slate-600'}">
             <span class="flex items-center gap-1.5 min-w-0">
-              <span class="inline-flex items-center justify-center w-4 h-4 rounded text-[9px] font-extrabold shrink-0 ${idx === 0 ? 'bg-emerald-600 text-white' : 'bg-slate-200 text-slate-700'}">${idx + 1}</span>
+              <span class="inline-flex items-center justify-center w-4 h-4 rounded text-[9px] font-extrabold shrink-0 ${idx === 0 ? 'bg-[#1d63f0] text-white' : 'bg-slate-200 text-slate-700'}">${idx + 1}</span>
               <span class="truncate">${label}</span>
             </span>
-            <span class="tabular-nums text-[10px] font-bold shrink-0 ${idx === 0 ? 'text-emerald-700' : 'text-slate-500'}">${getTop5ShortMetric(type, it)}</span>
+            <span class="tabular-nums text-[10px] font-bold shrink-0 ${idx === 0 ? 'text-[#1d63f0]' : 'text-slate-500'}">${getTop5ShortMetric(type, it)}</span>
           </button>
         `;
       }).join('');
@@ -2163,9 +2253,21 @@
           : `정기구독 적용 시 1일/1끼 ${fmtWon(item.subDaily)}원 (기본 ${fmtWon(item.dailyCost)}원 대비 -${item.subDiscount}%).`;
         return { badges: badges.join(' '), why };
       }
-      // grocery
+      // grocery / supplement
+      if (item.category === '영양제') {
+        const dailyDiff = Math.round(item.pricePerUnit - leader.pricePerUnit);
+        const badges = [
+          `<span class="px-1.5 py-0.5 rounded text-[10px] font-bold ${idx === 0 ? 'bg-[#1d63f0] text-white' : 'bg-blue-50 text-[#1d63f0]'}">${item.subCat || '영양제'}</span>`,
+          `<span class="px-1.5 py-0.5 rounded bg-slate-100 text-slate-700 text-[10px] font-semibold">${item.totalDays || Math.round(item.unitCount)}일분</span>`,
+          item.keyIngredient ? `<span class="px-1.5 py-0.5 rounded bg-slate-100 text-slate-600 text-[10px] font-semibold">${item.keyIngredient}</span>` : ''
+        ].filter(Boolean).join(' ');
+        const why = idx === 0
+          ? `동일 ${item.subCat || '영양제'} 분류 내 1일(1회) ${fmtWon(item.pricePerUnit)}원으로 가장 경제적입니다.`
+          : `1위 대비 1일(1회) +${fmtWon(dailyDiff)}원 · 총 ${item.totalDays || Math.round(item.unitCount)}일분 (${item.keyIngredient || item.unitLabel}).`;
+        return { badges, why };
+      }
       const grade = idx === 0 ? 'S급' : idx <= 2 ? 'A급' : 'B급';
-      const gradeCls = idx === 0 ? 'bg-emerald-600 text-white' : idx <= 2 ? 'bg-blue-100 text-blue-800' : 'bg-amber-100 text-amber-800';
+      const gradeCls = idx === 0 ? 'bg-[#1d63f0] text-white' : idx <= 2 ? 'bg-blue-50 text-[#1d63f0]' : 'bg-slate-100 text-slate-700';
       const badges = [
         `<span class="px-1.5 py-0.5 rounded text-[10px] font-bold ${gradeCls}">${grade}</span>`,
         `<span class="px-1.5 py-0.5 rounded bg-slate-100 text-slate-700 text-[10px] font-semibold">100g당 ${fmtWon(item.pricePer100g)}원</span>`,
@@ -2174,12 +2276,12 @@
       ].filter(Boolean).join(' ');
 
       let why = '';
-      if (item.category === '신선 채소·샐러드') {
+      if (item.category === '섬유질') {
         const diff = Math.round(item.pricePer100g - leader.pricePer100g);
         why = idx === 0
           ? `100g당 ${fmtWon(item.pricePer100g)}원으로 가장 경제적이며 식이섬유 ${fmtNum(item.fiber100)}g으로 포만감 효율이 우수합니다.`
           : `1위 대비 100g당 +${fmtWon(diff)}원 · 100kcal당 ${fmtWon(item.pricePer100kcal)}원, 식이섬유 ${fmtNum(item.fiber100)}g 함유.`;
-      } else if (item.category === '탄수화물·간편식') {
+      } else if (item.category === '탄수화물' || item.category === '지방') {
         why = idx === 0
           ? `100g당 식이섬유 ${fmtNum(item.fiber100)}g으로 포만감과 복합탄수 가성비가 가장 뛰어납니다.`
           : `100g당 ${fmtWon(item.pricePer100g)}원 · 식이섬유 ${fmtNum(item.fiber100)}g, 단백질 ${fmtNum(item.protein100)}g.`;
@@ -2188,24 +2290,31 @@
           ? Math.round(item.pricePer10gProtein - leader.pricePer10gProtein)
           : 0;
         why = idx === 0
-          ? `단백질 10g당 ${fmtWon(item.pricePer10gProtein)}원(100kcal당 ${fmtNum(item.proteinPer100kcal)}g)으로 카테고리 최고 효율입니다.`
+          ? `단백질 10g당 ${fmtWon(item.pricePer10gProtein)}원(100kcal당 ${fmtNum(item.proteinPer100kcal)}g)으로 동일 분류 최고 효율입니다.`
           : `1위 대비 단백질 10g당 +${fmtWon(p10Diff)}원 · 100kcal당 단백질 ${fmtNum(item.proteinPer100kcal)}g 효율.`;
       }
       return { badges, why };
     }
 
-    function openTop5Modal(type, cat, focusId) {
-      const list = getTop5List(type, cat);
+    function openTop5Modal(type, cat, focusId, subCat = '') {
+      // Auto-resolve subCat from focusId if caller didn't pass it explicitly
+      if (type === 'grocery' && !subCat && focusId) {
+        const fItem = state.products.find(x => x.id === focusId);
+        if (fItem && fItem.subCat) subCat = fItem.subCat;
+      }
+      const list = getTop5List(type, cat, subCat);
       if (list.length === 0) return;
       const leader = list[0];
+      const displayCat = subCat && subCat !== '전체' ? `${cat} · ${subCat}` : cat;
+      const countLabel = list.length >= 5 ? `TOP ${list.length}` : `동일 분류 ${list.length}개`;
 
-      document.getElementById('top5CatBadge').textContent = `${cat} TOP ${list.length}`;
-      document.getElementById('top5Title').textContent = `${cat} 가격·가성비 TOP ${list.length} 상세 비교`;
+      document.getElementById('top5CatBadge').textContent = `${displayCat} · ${countLabel}`;
+      document.getElementById('top5Title').textContent = `${displayCat} 가격·가성비 비교 (${list.length}개)`;
       document.getElementById('top5Subtitle').textContent = type === 'homegym'
-        ? '가격, 월 체감가, 층간소음 등급 및 설치 가로폭을 비교하고 바로 이동하세요.'
+        ? '플랫폼별 참고 기준가 예시(실시간 API 연동 전)와 월 체감가·소음·설치폭을 비교하고 최저가 플랫폼으로 이동하세요.'
         : type === 'nutrition'
-        ? '1일 섭취 단가와 정기구독 할인율을 비교하고 바로 이동하세요.'
-        : '단백질 10g당 단가, 100g당 가격, 당류·식이섬유 효율 기준으로 선정 이유를 비교합니다.';
+        ? '플랫폼별 참고 기준가 예시(실시간 API 연동 전)와 1일 섭취 단가·정기구독 할인율을 비교하세요.'
+        : `오직 '${displayCat}' 분류에 속한 상품만 엄격히 비교합니다 (플랫폼별 참고 기준가 예시 · 실시간 API 연동 전).`;
 
       const body = document.getElementById('top5Body');
       body.innerHTML = list.map((item, idx) => {
@@ -2215,38 +2324,37 @@
           ? `${fmtWon(item.price)}원`
           : type === 'nutrition'
           ? `${fmtWon(item.subDaily)}원/일`
-          : (item.category === '신선 채소·샐러드' || item.category === '탄수화물·간편식')
+          : item.category === '영양제'
+          ? `${fmtWon(item.pricePerUnit)}원/일`
+          : (item.category === '건강간식') ? `${fmtWon(item.price / Math.max(1, item.unitCount))}원/개` : (item.category === '섬유질' || item.category === '탄수화물' || item.category === '지방')
             ? `${fmtWon(item.pricePer100g)}원/100g`
             : `${fmtWon(item.pricePer10gProtein)}원/10g`;
 
         return `
-          <div class="rounded-xl border p-3.5 transition ${isFocus ? 'border-emerald-500 bg-emerald-50/40 shadow-sm' : 'border-slate-200 bg-white hover:border-slate-300'}">
+          <div class="rounded-xl border p-3.5 transition ${isFocus ? 'border-[#1d63f0] bg-[#f4f8ff] shadow-sm' : 'border-slate-200 bg-white hover:border-slate-300'}">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
               <div class="flex items-start gap-2.5 min-w-0">
-                <span class="inline-flex items-center justify-center w-6 h-6 rounded-lg text-xs font-extrabold shrink-0 mt-0.5 tabular-nums ${idx === 0 ? 'bg-emerald-600 text-white' : idx < 3 ? 'bg-slate-900 text-white' : 'bg-slate-100 text-slate-600'}">${idx + 1}</span>
+                <span class="inline-flex items-center justify-center w-6 h-6 rounded-lg text-xs font-extrabold shrink-0 mt-0.5 tabular-nums ${idx === 0 ? 'bg-[#1d63f0] text-white' : idx < 3 ? 'bg-slate-900 text-white' : 'bg-slate-100 text-slate-600'}">${idx + 1}</span>
                 <div class="min-w-0">
                   <div class="flex flex-wrap items-center gap-1.5">
                     <span class="text-xs font-bold text-slate-900">${item.brand ? item.brand + ' ' : ''}${item.name}</span>
-                    ${isFocus ? '<span class="px-1.5 py-0.5 rounded bg-emerald-600 text-white text-[9px] font-bold">선택 상품</span>' : ''}
-                    ${item.affiliateUrl ? '<span class="px-1.5 py-0.5 rounded bg-blue-50 text-blue-700 border border-blue-200 text-[9px] font-bold">제휴 링크</span>' : ''}
+                    ${isFocus ? '<span class="px-1.5 py-0.5 rounded bg-[#1d63f0] text-white text-[9px] font-bold">선택 상품</span>' : ''}
+                    ${isOfferAffiliated(item, getLowestOffer(item, type)) ? '<span class="px-1.5 py-0.5 rounded bg-blue-50 text-blue-700 border border-blue-200 text-[9px] font-bold">제휴 링크</span>' : ''}
                   </div>
                   <div class="flex flex-wrap gap-1 mt-1.5">${badges}</div>
                   <p class="text-[11px] text-slate-600 mt-1.5 leading-snug">${why}</p>
+                  <div class="flex flex-wrap items-center gap-1.5 mt-2 pt-2 border-t border-slate-100">
+                    ${renderPlatformCompareBar(item, type)}
+                  </div>
                 </div>
               </div>
 
               <div class="flex sm:flex-col items-center sm:items-end justify-between gap-2 shrink-0 pt-2 sm:pt-0 border-t sm:border-t-0 border-slate-100">
                 <div class="text-left sm:text-right tabular-nums">
                   <div class="text-[10px] text-slate-400">핵심 기준가</div>
-                  <div class="text-sm font-extrabold ${idx === 0 ? 'text-emerald-700' : 'text-slate-900'}">${primaryMetric}</div>
+                  <div class="text-sm font-extrabold ${idx === 0 ? 'text-[#1d63f0]' : 'text-slate-900'}">${primaryMetric}</div>
                 </div>
-                <div class="flex items-center gap-1.5">
-                  <a href="${getCoupangUrl(item)}" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg bg-slate-900 hover:bg-slate-800 text-white text-[11px] font-bold inline-flex items-center gap-1 transition">
-                    쿠팡 이동
-                    <i data-lucide="external-link" class="w-3 h-3"></i>
-                  </a>
-                  <a href="${getNaverUrl(item)}" target="_blank" rel="noopener noreferrer" title="네이버쇼핑 가격 비교" class="px-2.5 py-1.5 rounded-lg bg-[#03C75A]/10 hover:bg-[#03C75A]/20 text-[#029944] border border-[#03C75A]/30 text-[11px] font-extrabold transition">N</a>
-                </div>
+                ${renderLowestOfferBtn(item, type, 'modal')}
               </div>
             </div>
           </div>
@@ -2287,6 +2395,9 @@
 
       if (state.category !== '전체') {
         list = list.filter(p => p.category === state.category);
+        if (state.category !== '전체' && state.suppSub !== '전체') {
+          list = list.filter(p => p.subCat === state.suppSub);
+        }
       }
       if (q) {
         list = list.filter(p =>
@@ -2343,13 +2454,20 @@
         btn.addEventListener('click', () => {
           const cat = btn.getAttribute('data-cat');
           state.category = cat;
-          // Auto-switch sort & chart metric nicely for Fresh Veggies
-          if (cat === '신선 채소·샐러드') {
+          state.suppSub = '전체';
+          // Auto-switch sort & chart metric per 6 categories
+          if (cat === '섬유질') {
+            state.sort = 'fiber100';
+            state.chartMetric = 'fiber100';
+          } else if (cat === '탄수화물' || cat === '지방') {
             state.sort = 'pricePer100g';
             state.chartMetric = 'per100g';
-          } else if (state.chartMetric === 'per100g' && state.sort === 'pricePer100g' && cat !== '전체') {
+          } else if (cat === '단백질' || cat === '전체') {
             state.sort = 'pricePer10gProtein';
             state.chartMetric = 'protein10';
+          } else if (cat === '건강간식') {
+            state.sort = 'pricePer100g';
+            state.chartMetric = 'per100g';
           }
           document.getElementById('sortSelect').value = state.sort;
           syncChartMetricButtons();
@@ -2368,11 +2486,39 @@
       });
     }
 
+    function renderSubTabs() {
+      const wrap = document.getElementById('suppSubTabs');
+      if (!wrap) return;
+      const subs = SUB_CATS[state.category];
+      if (!subs || subs.length === 0) {
+        wrap.classList.add('hidden');
+        return;
+      }
+      wrap.classList.remove('hidden');
+      wrap.innerHTML = `<span class="text-[11px] font-bold text-[#1d63f0] mr-1 shrink-0">${state.category} 세부 원재료</span>` +
+        subs.map(s => {
+          const cnt = s === '전체'
+            ? state.products.filter(p => p.category === state.category).length
+            : state.products.filter(p => p.category === state.category && p.subCat === s).length;
+          const active = state.suppSub === s;
+          return `<button type="button" data-supp-sub="${s}" class="supp-sub-chip ${active ? 'chip-active' : 'bg-white text-slate-600 hover:bg-slate-50'} shrink-0 px-2.5 py-1 rounded-full text-[11px] font-semibold border border-slate-200 transition">${s} <span class="opacity-65 tabular-nums">${cnt}</span></button>`;
+        }).join('');
+      wrap.querySelectorAll('.supp-sub-chip').forEach(chip => {
+        chip.addEventListener('click', () => {
+          state.suppSub = chip.getAttribute('data-supp-sub');
+          renderSubTabs();
+          renderResults(getFilteredAndSorted());
+          renderKPIs(getFilteredAndSorted());
+          renderChart(getFilteredAndSorted());
+        });
+      });
+    }
+
     function renderKPIs(list) {
       document.getElementById('kpiCount').textContent = String(list.length);
       document.getElementById('kpiCategoryHint').textContent = state.category === '전체' ? '전체 카테고리 기준' : `${state.category} 탭`;
 
-      const isVeg = state.category === '신선 채소·샐러드';
+      const isVeg = state.category === '섬유질' || state.category === '탄수화물' || state.category === '지방';
       if (isVeg) {
         document.getElementById('kpiBestLabel').textContent = '최저 100g당 가격';
         document.getElementById('kpiBestUnit').textContent = '원/100g';
@@ -2408,7 +2554,8 @@
         document.getElementById('kpiAvgSub').textContent = '-';
       }
 
-      document.getElementById('veggieGuideBanner').classList.toggle('hidden', state.category !== '신선 채소·샐러드');
+      document.getElementById('veggieGuideBanner').classList.toggle('hidden', state.category !== '섬유질');
+      renderSubTabs();
     }
 
     let chartInstance = null;
@@ -2532,7 +2679,7 @@
         cardsGrid.innerHTML = list.map((p, idx) => {
           const catStyle = CATEGORY_COLORS[p.category] || { bg: '#f1f5f9', text: '#334155' };
           const alerted = state.alerts.has(p.id);
-          const isVeg = p.category === '신선 채소·샐러드';
+          const isVeg = p.category === '섬유질';
           return `
             <article id="prod-${p.id}" class="bg-white border border-slate-200 rounded-xl p-4 shadow-sm card-lift flex flex-col ${state.highlightId === p.id ? 'row-highlight' : ''}">
               <!-- Top row badges -->
@@ -2564,6 +2711,22 @@
               </div>
 
               <!-- Primary Unit Price Highlight Box -->
+              ${p.category === '영양제' ? `
+              <div class="grid grid-cols-3 gap-1.5 bg-teal-50/60 border border-teal-100 rounded-lg p-2.5 mb-3 text-center tabular-nums">
+                <div>
+                  <div class="text-[10px] text-teal-700 font-semibold">1일(1회) 단가</div>
+                  <div class="text-sm font-extrabold text-teal-800 mt-0.5">${fmtWon(p.pricePerUnit)}원</div>
+                </div>
+                <div class="border-x border-teal-200/60">
+                  <div class="text-[10px] text-slate-500">총 일수/회수</div>
+                  <div class="text-sm font-extrabold text-slate-900 mt-0.5">${p.totalDays || Math.round(p.unitCount)}일분</div>
+                </div>
+                <div>
+                  <div class="text-[10px] text-slate-500">핵심 성분</div>
+                  <div class="text-[11px] font-bold text-slate-800 mt-1 truncate" title="${p.keyIngredient || ''}">${p.keyIngredient || '-'}</div>
+                </div>
+              </div>
+              ` : `
               <div class="grid grid-cols-3 gap-1.5 bg-slate-50 border border-slate-100 rounded-lg p-2.5 mb-3 text-center tabular-nums">
                 <div>
                   <div class="text-[10px] text-slate-500">단백질 10g당</div>
@@ -2578,6 +2741,7 @@
                   <div class="text-sm font-bold text-slate-800 mt-0.5">${fmtWon(p.pricePerUnit)}원</div>
                 </div>
               </div>
+              `}
 
               <!-- Nutrition Grid -->
               <div class="grid grid-cols-4 gap-1 text-[11px] text-slate-600 mb-3 tabular-nums">
@@ -2609,19 +2773,19 @@
               <div class="mt-auto pt-2.5 border-t border-slate-100 space-y-2">
                 <div class="bg-slate-50 border border-slate-100 rounded-lg p-2 space-y-1">
                   <div class="flex items-center justify-between text-[10px]">
-                    <span class="font-bold text-slate-700">${p.category} 가격·가성비 TOP 5</span>
+                    <span class="font-bold text-slate-700">${p.subCat || p.category} 동일 분류 비교</span>
                     <span class="text-slate-400">참고 기준가 · 2026-12</span>
                   </div>
-                  ${buildMiniTop5Html('grocery', p.category, p.id)}
+                  ${buildMiniTop5Html('grocery', p.category, p.id, p.subCat || '')}
                 </div>
                 <div class="flex items-center gap-1.5">
-                  <button type="button" data-cart-add="${p.id}" class="cart-add-btn py-2 px-2.5 rounded-lg text-xs font-semibold bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 transition inline-flex items-center justify-center gap-1 shrink-0">
+                  <button type="button" data-cart-add="${p.id}" class="cart-add-btn py-2 px-2 rounded-lg text-[11px] font-bold bg-[#edf3ff] hover:bg-[#dce8ff] text-[#1d63f0] border border-[#cde0ff] transition inline-flex items-center justify-center gap-0.5 shrink-0">
                     <i data-lucide="plus" class="w-3.5 h-3.5"></i>
                     담기
                   </button>
-                  <button type="button" data-top5-type="grocery" data-top5-cat="${p.category}" data-top5-focus="${p.id}" class="top5-open-btn flex-1 py-2 px-2.5 rounded-lg text-xs font-bold bg-slate-900 hover:bg-slate-800 text-white transition inline-flex items-center justify-center gap-1">
-                    TOP 5 비교·이유 보기
-                    <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
+                  ${renderLowestOfferBtn(p, 'grocery', 'card')}
+                  <button type="button" data-top5-type="grocery" data-top5-cat="${p.category}" data-top5-sub="${p.subCat || ''}" data-top5-focus="${p.id}" title="플랫폼·TOP 5 상세 비교" class="top5-open-btn py-2 px-2.5 rounded-lg text-[11px] font-bold bg-slate-900 hover:bg-slate-800 text-white transition inline-flex items-center justify-center shrink-0">
+                    비교
                   </button>
                 </div>
               </div>
@@ -2664,10 +2828,9 @@
               </td>
               <td class="px-3 py-3">
                 <div class="flex items-center justify-center gap-1">
-                  <button type="button" data-cart-add="${p.id}" class="cart-add-btn px-2 py-1.5 rounded bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 text-[11px] font-semibold">담기</button>
-                  <button type="button" data-top5-type="grocery" data-top5-cat="${p.category}" data-top5-focus="${p.id}" class="top5-open-btn px-2 py-1.5 rounded bg-blue-600 hover:bg-blue-700 text-white text-[11px] font-semibold">5위</button>
-                  <a href="${getCoupangUrl(p)}" target="_blank" rel="noopener noreferrer" title="쿠팡 최저가 검색" class="px-2 py-1.5 rounded bg-slate-900 hover:bg-slate-800 text-white text-[11px] font-semibold">쿠팡</a>
-                  <a href="${getNaverUrl(p)}" target="_blank" rel="noopener noreferrer" title="네이버쇼핑 검색" class="px-1.5 py-1.5 rounded bg-[#03C75A]/10 hover:bg-[#03C75A]/20 text-[#029944] border border-[#03C75A]/30 text-[11px] font-extrabold">N</a>
+                  <button type="button" data-cart-add="${p.id}" class="cart-add-btn px-2 py-1.5 rounded bg-emerald-50 hover:bg-[#edf3ff] text-[#1d63f0] border border-[#cde0ff] text-[11px] font-semibold">담기</button>
+                  <button type="button" data-top5-type="grocery" data-top5-cat="${p.category}" data-top5-sub="${p.subCat || ''}" data-top5-focus="${p.id}" class="top5-open-btn px-2 py-1.5 rounded bg-blue-600 hover:bg-blue-700 text-white text-[11px] font-semibold">5위</button>
+                  ${renderLowestOfferBtn(p, 'grocery', 'table')}
                   <button type="button" data-alert-id="${p.id}" data-alert-type="grocery" data-alert-name="${p.brand} ${p.name}" data-alert-price="${p.price}" title="목표가 알림" class="alert-btn p-1.5 rounded border ${alerted ? 'bg-amber-50 border-amber-300 text-amber-700' : 'border-slate-200 text-slate-400 hover:text-slate-700'}">
                     <i data-lucide="${alerted ? 'bell-ring' : 'bell'}" class="w-3 h-3"></i>
                   </button>
@@ -2868,7 +3031,7 @@
           badge.textContent = '가성비 B등급 (무난)';
           badge.className = 'px-2 py-0.5 rounded-full text-xs font-bold bg-blue-100 text-blue-800';
         } else {
-          badge.textContent = '가성비 C등급 (고단가)';
+          badge.textContent = '가성비 C등급 (프리미엄)';
           badge.className = 'px-2 py-0.5 rounded-full text-xs font-bold bg-amber-100 text-amber-800';
         }
 
@@ -2890,7 +3053,7 @@
     }
 
     // Tier Ranking Board (S / A / B) computed directly from live state.products
-    const PROTEIN_CATS = new Set(['닭가슴살', '계란·난백', '그릭요거트·유제품', '참치·해산물·육류', 'RTD 단백질 음료']);
+    const PROTEIN_CATS = new Set(['단백질']);
 
     function scoreProductForTab(m, tab) {
       if (tab === 'veggie') {
@@ -2908,12 +3071,12 @@
         return priceScore * 0.35 + fiberScore * 0.45 + sugarScore * 0.20;
       }
       // protein / all default: protein10 price (lower better), protein/100kcal (higher better), low sugar
-      if (m.category === '신선 채소·샐러드') {
+      if (m.category === '섬유질') {
         const priceScore = Math.max(0, 100 - (m.pricePer100g / 18));
         const fiberScore = Math.min(100, m.fiber100 * 30);
         return (priceScore * 0.55 + fiberScore * 0.45) * 0.9;
       }
-      if (m.category === '탄수화물·간편식') {
+      if (m.category === '탄수화물') {
         const fiberScore = Math.min(100, m.fiber100 * 14);
         const priceScore = Math.max(0, 100 - (m.pricePer100g / 16));
         return (fiberScore * 0.5 + priceScore * 0.5) * 0.82;
@@ -2934,10 +3097,10 @@
         pool = all.filter(m => PROTEIN_CATS.has(m.category));
         criteria = '단백질 원재료 기준: 단백질 10g당 단가(55%) · 100kcal당 단백질 효율(35%) · 저당(10%) 자동 산출';
       } else if (tab === 'veggie') {
-        pool = all.filter(m => m.category === '신선 채소·샐러드');
+        pool = all.filter(m => m.category === '섬유질');
         criteria = '야채·식이섬유 기준: 100g당 가격(45%) · 식이섬유 함량(35%) · 저칼로리·포만감(20%) 자동 산출';
       } else if (tab === 'carb') {
-        pool = all.filter(m => m.category === '탄수화물·간편식');
+        pool = all.filter(m => m.category === '탄수화물');
         criteria = '탄수화물 기준: 식이섬유 함량(45%) · 100g당 가격(35%) · 저당(20%) 자동 산출';
       } else {
         pool = all;
@@ -2952,10 +3115,10 @@
         const protScored = all.filter(m => PROTEIN_CATS.has(m.category))
           .map(m => ({ m, score: scoreProductForTab(m, 'protein') }))
           .sort((a, b) => b.score - a.score);
-        const vegScored = all.filter(m => m.category === '신선 채소·샐러드')
+        const vegScored = all.filter(m => m.category === '섬유질')
           .map(m => ({ m, score: scoreProductForTab(m, 'veggie') }))
           .sort((a, b) => b.score - a.score);
-        const carbScored = all.filter(m => m.category === '탄수화물·간편식')
+        const carbScored = all.filter(m => m.category === '탄수화물')
           .map(m => ({ m, score: scoreProductForTab(m, 'carb') }))
           .sort((a, b) => b.score - a.score);
 
@@ -2988,10 +3151,10 @@
     }
 
     function formatTierMetric(m, tab) {
-      if (tab === 'veggie' || m.category === '신선 채소·샐러드') {
+      if (tab === 'veggie' || m.category === '섬유질') {
         return `${fmtWon(m.pricePer100g)}원/100g · 섬유 ${fmtNum(m.fiber100)}g`;
       }
-      if (tab === 'carb' || m.category === '탄수화물·간편식') {
+      if (tab === 'carb' || m.category === '탄수화물') {
         return `${fmtWon(m.pricePer100g)}원/100g · 섬유 ${fmtNum(m.fiber100)}g`;
       }
       return `${m.pricePer10gProtein !== null ? fmtWon(m.pricePer10gProtein) + '원/10g' : '-'} · ${fmtNum(m.proteinPer100kcal)}g/100kcal`;
@@ -3081,10 +3244,10 @@
           document.querySelectorAll('.cond-chip').forEach(c => c.classList.remove('chip-active'));
 
           state.category = cat;
-          if (cat === '신선 채소·샐러드') {
+          if (cat === '섬유질') {
             state.sort = 'pricePer100g';
             state.chartMetric = 'per100g';
-          } else if (cat === '탄수화물·간편식') {
+          } else if (cat === '탄수화물' || cat === '지방' || cat === '건강간식') {
             state.sort = 'fiber100';
             state.chartMetric = 'fiber100';
           } else {
@@ -3251,12 +3414,14 @@
 
       document.getElementById('groceryCategoryBar').classList.toggle('hidden', svc !== 'grocery');
       document.getElementById('groceryView').classList.toggle('hidden', svc !== 'grocery');
+      document.getElementById('stacksView').classList.toggle('hidden', svc !== 'stacks');
       document.getElementById('homegymView').classList.toggle('hidden', svc !== 'homegym');
       document.getElementById('gymptView').classList.toggle('hidden', svc !== 'gympt');
       document.getElementById('nutritionView').classList.toggle('hidden', svc !== 'nutrition');
       document.getElementById('healthcalcView').classList.toggle('hidden', svc !== 'healthcalc');
 
-      if (svc === 'homegym') renderHomeGym();
+      if (svc === 'stacks') renderStacks();
+      else if (svc === 'homegym') renderHomeGym();
       else if (svc === 'gympt') renderGymPT();
       else if (svc === 'nutrition') renderNutrition();
       else if (svc === 'healthcalc') { renderHealthCalc(); syncAllSliders(); }
@@ -3266,6 +3431,86 @@
     }
 
     // Home Gym Renderer
+    // Supplement Stack Recommendations Renderer
+    function renderStacks() {
+      const grid = document.getElementById('stacksGrid');
+      if (!grid) return;
+
+      grid.innerHTML = SUPP_STACKS.map(stack => {
+        const items = stack.itemIds.map(id => {
+          const p = state.products.find(x => x.id === id);
+          return p ? computeMetrics(p) : null;
+        }).filter(Boolean);
+
+        const dailyTotal = items.reduce((sum, it) => sum + it.pricePerUnit, 0);
+        const monthlyTotal = dailyTotal * 30;
+
+        return `
+          <article class="bg-white border border-slate-200 rounded-2xl p-5 shadow-sm card-lift flex flex-col gap-4">
+            <div class="flex items-start justify-between gap-2">
+              <div>
+                <span class="inline-block px-2 py-0.5 rounded-md text-[10px] font-bold ${stack.badgeCls}">${stack.badge}</span>
+                <h3 class="text-base sm:text-lg font-extrabold text-slate-900 mt-1.5">${stack.title}</h3>
+              </div>
+              <div class="text-right shrink-0 tabular-nums bg-slate-50 border border-slate-100 rounded-xl px-3 py-2">
+                <div class="text-[10px] text-slate-500">예상 월 비용</div>
+                <div class="text-base font-extrabold text-emerald-700">${fmtWon(monthlyTotal)}원</div>
+                <div class="text-[10px] text-slate-400">1일 약 ${fmtWon(dailyTotal)}원</div>
+              </div>
+            </div>
+
+            <p class="text-xs text-slate-600 bg-emerald-50/50 border border-emerald-100 rounded-xl px-3.5 py-2.5 leading-relaxed">
+              <strong>조합 시너지:</strong> ${stack.synergy}
+            </p>
+
+            <div class="space-y-2">
+              ${items.map(it => `
+                <div class="flex items-center justify-between gap-2 p-2.5 rounded-xl border border-slate-100 bg-slate-50/70">
+                  <div class="min-w-0">
+                    <div class="text-xs font-bold text-slate-900 truncate">${it.brand} ${it.name}</div>
+                    <div class="text-[10px] text-slate-500 tabular-nums mt-0.5">${it.keyIngredient || it.unitLabel} · 1일 ${fmtWon(it.pricePerUnit)}원 (${it.totalDays || Math.round(it.unitCount)}일분)</div>
+                  </div>
+                  <div class="flex items-center gap-1 shrink-0">
+                    ${renderLowestOfferBtn(it, 'grocery', 'stack')}
+                  </div>
+                </div>
+              `).join('')}
+            </div>
+
+            <button type="button" data-stack-fav="${stack.id}" class="stack-fav-btn mt-auto w-full py-2.5 rounded-xl bg-rose-50 hover:bg-rose-100 text-rose-700 border border-rose-200 text-xs font-bold transition inline-flex items-center justify-center gap-1.5">
+              <i data-lucide="heart" class="w-4 h-4"></i>
+              이 조합 한 번에 즐겨찾기 추가
+            </button>
+          </article>
+        `;
+      }).join('');
+
+      grid.querySelectorAll('.stack-fav-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const sid = btn.getAttribute('data-stack-fav');
+          const stack = SUPP_STACKS.find(s => s.id === sid);
+          if (!stack) return;
+          let added = 0;
+          stack.itemIds.forEach(id => {
+            const p = state.products.find(x => x.id === id);
+            if (!p) return;
+            const key = `grocery:${p.id}`;
+            if (!state.favorites.has(key)) {
+              state.favorites.add(key);
+              state.favoriteMeta[key] = { name: `${p.brand} ${p.name}`, price: p.price, type: 'grocery' };
+              added++;
+            }
+          });
+          persistState();
+          updateSavedBadge();
+          renderSavedDrawer();
+          showToast(`<strong>${stack.title}</strong> 구성품 ${added > 0 ? added + '개를' : '(이미 모두 담김)'} 즐겨찾기에 저장했습니다.`, 'green');
+        });
+      });
+
+      if (window.lucide) lucide.createIcons();
+    }
+
     function renderHomeGym() {
       let list = [...HOMEGYM_ITEMS];
       if (state.hgFilters.has('foldable')) list = list.filter(x => x.foldable);
@@ -3321,10 +3566,12 @@
                 </div>
                 ${buildMiniTop5Html('homegym', '홈짐·운동기구', item.id)}
               </div>
-              <button type="button" data-top5-type="homegym" data-top5-cat="홈짐·운동기구" data-top5-focus="${item.id}" class="top5-open-btn w-full py-2 rounded-lg text-xs font-bold bg-slate-900 hover:bg-slate-800 text-white transition inline-flex items-center justify-center gap-1">
-                TOP 5 비교·이유 보기
-                <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
-              </button>
+              <div class="flex items-center gap-1.5">
+                ${renderLowestOfferBtn(item, 'homegym', 'card')}
+                <button type="button" data-top5-type="homegym" data-top5-cat="홈짐·운동기구" data-top5-focus="${item.id}" class="top5-open-btn py-2 px-3 rounded-lg text-[11px] font-bold bg-slate-900 hover:bg-slate-800 text-white transition inline-flex items-center justify-center shrink-0">
+                  비교
+                </button>
+              </div>
             </div>
           </article>
         `;
@@ -3429,15 +3676,17 @@
             <div class="mt-auto pt-2 border-t border-slate-100 space-y-2">
               <div class="bg-slate-50 border border-slate-100 rounded-lg p-2 space-y-1">
                 <div class="flex items-center justify-between text-[10px]">
-                  <span class="font-bold text-slate-700">${item.category} TOP 5</span>
+                  <span class="font-bold text-slate-700">${item.category} 동일 분류 비교</span>
                   <span class="text-slate-400">참고 기준가 · 2026-12</span>
                 </div>
                 ${buildMiniTop5Html('nutrition', item.category, item.id)}
               </div>
-              <button type="button" data-top5-type="nutrition" data-top5-cat="${item.category}" data-top5-focus="${item.id}" class="top5-open-btn w-full py-2 rounded-lg text-xs font-bold bg-slate-900 hover:bg-slate-800 text-white transition inline-flex items-center justify-center gap-1">
-                TOP 5 비교·이유 보기
-                <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
-              </button>
+              <div class="flex items-center gap-1.5">
+                ${renderLowestOfferBtn(item, 'nutrition', 'card')}
+                <button type="button" data-top5-type="nutrition" data-top5-cat="${item.category}" data-top5-focus="${item.id}" class="top5-open-btn py-2 px-3 rounded-lg text-[11px] font-bold bg-slate-900 hover:bg-slate-800 text-white transition inline-flex items-center justify-center shrink-0">
+                  비교
+                </button>
+              </div>
             </div>
           </article>
         `;
@@ -3451,9 +3700,59 @@
 
     // Health & Diet Calculator Renderer
     function renderHealthCalc() {
-      const age = Math.max(14, Math.min(95, Number(document.getElementById('hcAge').value) || 29));
-      const heightCm = Math.max(120, Math.min(220, Number(document.getElementById('hcHeight').value) || 175));
-      const weightKg = Math.max(30, Math.min(200, Number(document.getElementById('hcWeight').value) || 73));
+      const ageRaw = document.getElementById('hcAge').value.trim();
+      const hRaw = document.getElementById('hcHeight').value.trim();
+      const wRaw = document.getElementById('hcWeight').value.trim();
+
+      const ageVal = ageRaw === '' ? NaN : Number(ageRaw);
+      const heightVal = hRaw === '' ? NaN : Number(hRaw);
+      const weightVal = wRaw === '' ? NaN : Number(wRaw);
+      const ready = Number.isFinite(ageVal) && ageVal > 0 && Number.isFinite(heightVal) && heightVal > 0 && Number.isFinite(weightVal) && weightVal > 0;
+
+      const emptyPrompt = document.getElementById('hcEmptyPrompt');
+      if (emptyPrompt) emptyPrompt.classList.toggle('hidden', ready);
+
+      // Always keep 1RM calculator working independently
+      const rmW = Math.max(0, Number(document.getElementById('hcRmWeight').value) || 0);
+      const rmR = Math.max(1, Math.min(30, Number(document.getElementById('hcRmReps').value) || 1));
+      const oneRm = rmR === 1 ? rmW : rmW * (1 + rmR / 30);
+      document.getElementById('hcRmVal').textContent = rmW > 0 ? `${oneRm.toFixed(1)} kg` : '- kg';
+      document.getElementById('hcRm70').textContent = rmW > 0 ? `${(oneRm * 0.7).toFixed(1)} kg` : '- kg';
+      document.getElementById('hcRm80').textContent = rmW > 0 ? `${(oneRm * 0.8).toFixed(1)} kg` : '- kg';
+      document.getElementById('hcRm85').textContent = rmW > 0 ? `${(oneRm * 0.85).toFixed(1)} kg` : '- kg';
+
+      if (!ready) {
+        document.getElementById('hcBmiVal').textContent = '-';
+        const badge = document.getElementById('hcBmiBadge');
+        badge.textContent = '입력 대기';
+        badge.className = 'px-2.5 py-0.5 rounded-full text-xs font-bold bg-slate-100 text-slate-500';
+        document.getElementById('hcBmiMarker').style.left = '0%';
+        document.getElementById('hcStdWeight').textContent = '- kg';
+        document.getElementById('hcHealthyRange').textContent = '- ~ - kg';
+        document.getElementById('hcBmrVal').textContent = '-';
+        document.getElementById('hcTdeeVal').textContent = '-';
+        document.getElementById('hcMildDeficit').textContent = '- kcal/일';
+        document.getElementById('hcStdDeficit').textContent = '- kcal/일';
+        document.getElementById('hcMacroKcal').textContent = '-';
+        document.getElementById('hcProtG').textContent = '-';
+        document.getElementById('hcCarbG').textContent = '-';
+        document.getElementById('hcFatG').textContent = '-';
+        document.getElementById('hcProtPct').textContent = '-% · -kcal';
+        document.getElementById('hcCarbPct').textContent = '-% · -kcal';
+        document.getElementById('hcFatPct').textContent = '-% · -kcal';
+        document.getElementById('hcBarProt').style.width = '0%';
+        document.getElementById('hcBarCarb').style.width = '0%';
+        document.getElementById('hcBarFat').style.width = '0%';
+        document.getElementById('hcSyncProtText').textContent = '-g';
+        document.getElementById('hcWaterL').textContent = '-';
+        document.getElementById('hcWaterHint').textContent = '나이·키·몸무게를 입력하면 일일 권장 수분 섭취량이 표시됩니다.';
+        state.hcCalcProtein = 0;
+        return;
+      }
+
+      const age = Math.max(14, Math.min(95, ageVal));
+      const heightCm = Math.max(120, Math.min(220, heightVal));
+      const weightKg = Math.max(30, Math.min(200, weightVal));
       const activity = Number(document.getElementById('hcActivity').value) || 1.55;
       const isMale = state.hcGender === 'M';
 
@@ -3553,17 +3852,14 @@
       document.getElementById('hcWaterL').textContent = waterL.toFixed(1);
       document.getElementById('hcWaterHint').textContent = `500ml 물병 기준 하루 약 ${bottles.toFixed(1)}병 (체중×33ml + 운동시간×10ml 기준)`;
 
-      // 5. 1RM Epley Calculator
-      const rmW = Math.max(0, Number(document.getElementById('hcRmWeight').value) || 0);
-      const rmR = Math.max(1, Math.min(30, Number(document.getElementById('hcRmReps').value) || 1));
-      const oneRm = rmR === 1 ? rmW : rmW * (1 + rmR / 30);
-      document.getElementById('hcRmVal').textContent = `${oneRm.toFixed(1)} kg`;
-      document.getElementById('hcRm70').textContent = `${(oneRm * 0.7).toFixed(1)} kg`;
-      document.getElementById('hcRm80').textContent = `${(oneRm * 0.8).toFixed(1)} kg`;
-      document.getElementById('hcRm85').textContent = `${(oneRm * 0.85).toFixed(1)} kg`;
+
     }
 
     function applyProteinGoalToSimulator() {
+      if (!state.hcCalcProtein || state.hcCalcProtein <= 0) {
+        showToast('먼저 나이·키·몸무게를 입력해 주세요.');
+        return;
+      }
       const clamped = Math.max(60, Math.min(220, Math.round(state.hcCalcProtein / 5) * 5));
       state.targetProtein = clamped;
       persistState();
@@ -3590,6 +3886,7 @@
       state.search = '';
       state.filters.clear();
       state.category = '전체';
+      state.suppSub = '전체';
       state.sort = 'pricePer10gProtein';
       state.chartMetric = 'protein10';
       state.groceryPriceCap = 2500;
@@ -3794,8 +4091,18 @@
           renderHealthCalc();
         });
         numEl.addEventListener('input', () => {
-          sldEl.value = numEl.value;
-          paintSliderTrack(sldEl);
+          if (numId === 'hcAge') {
+            numEl.value = numEl.value.replace(/[^0-9]/g, '');
+          } else if (numId === 'hcHeight' || numId === 'hcWeight') {
+            let cleaned = numEl.value.replace(/[^0-9.]/g, '');
+            const parts = cleaned.split('.');
+            if (parts.length > 2) cleaned = parts[0] + '.' + parts.slice(1).join('');
+            numEl.value = cleaned;
+          }
+          if (numEl.value !== '' && Number.isFinite(Number(numEl.value))) {
+            sldEl.value = numEl.value;
+            paintSliderTrack(sldEl);
+          }
         });
       });
 
@@ -3829,7 +4136,42 @@
         });
       });
 
-      // Main 4-Service Switcher
+      // Home Button (Logo + explicit Home button)
+      const goHome = () => {
+        state.category = '전체';
+        state.suppSub = '전체';
+        state.search = '';
+        state.filters.clear();
+        state.groceryPriceCap = 2500;
+        document.getElementById('searchInput').value = '';
+        document.querySelectorAll('.cond-chip').forEach(c => c.classList.remove('chip-active'));
+        document.querySelectorAll('.supp-sub-chip').forEach(c => {
+          if (c.getAttribute('data-supp-sub') === '전체') c.classList.add('chip-active');
+          else c.classList.remove('chip-active');
+        });
+        const gSlider = document.getElementById('groceryPriceSlider');
+        if (gSlider) { gSlider.value = '2500'; paintSliderTrack(gSlider); }
+        const gBadge = document.getElementById('groceryPriceCapBadge');
+        if (gBadge) gBadge.textContent = '전체 (≤2,500원)';
+        switchService('grocery');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      };
+      document.getElementById('logoHomeBtn').addEventListener('click', goHome);
+      document.getElementById('navHomeBtn').addEventListener('click', goHome);
+
+      // Supplement sub-category chips
+      document.querySelectorAll('.supp-sub-chip').forEach(chip => {
+        chip.addEventListener('click', () => {
+          state.suppSub = chip.getAttribute('data-supp-sub');
+          document.querySelectorAll('.supp-sub-chip').forEach(c => {
+            if (c.getAttribute('data-supp-sub') === state.suppSub) c.classList.add('chip-active');
+            else c.classList.remove('chip-active');
+          });
+          renderAll();
+        });
+      });
+
+      // Main 6-Service Switcher
       document.querySelectorAll('.svc-tab').forEach(btn => {
         btn.addEventListener('click', () => switchService(btn.getAttribute('data-service')));
       });
@@ -3997,7 +4339,8 @@
         const type = btn.getAttribute('data-top5-type');
         const cat = btn.getAttribute('data-top5-cat');
         const focusId = btn.getAttribute('data-top5-focus');
-        openTop5Modal(type, cat, focusId);
+        const subCat = btn.getAttribute('data-top5-sub') || '';
+        openTop5Modal(type, cat, focusId, subCat);
       });
 
       // Escape key closes modals
@@ -4110,25 +4453,43 @@
         if (!res.ok) return;
         const payload = await res.json();
         if (!payload || !Array.isArray(payload.items) || payload.items.length === 0) return;
-
         let merged = 0;
         payload.items.forEach(ext => {
           if (!ext || !ext.id) return;
           const idx = state.products.findIndex(p => p.id === ext.id);
           if (idx !== -1) {
             state.products[idx] = { ...state.products[idx], ...ext };
+            if (Array.isArray(ext.offers) && ext.offers.length > 0) {
+              const lowest = getLowestOffer(state.products[idx], 'grocery');
+              if (lowest && lowest.price > 0) state.products[idx].price = lowest.price;
+            }
             merged++;
+          } else {
+            const hi = HOMEGYM_ITEMS.findIndex(p => p.id === ext.id);
+            if (hi !== -1) {
+              HOMEGYM_ITEMS[hi] = { ...HOMEGYM_ITEMS[hi], ...ext };
+              if (Array.isArray(ext.offers) && ext.offers.length > 0) {
+                const lowest = getLowestOffer(HOMEGYM_ITEMS[hi], 'homegym');
+                if (lowest && lowest.price > 0) HOMEGYM_ITEMS[hi].price = lowest.price;
+              }
+              merged++;
+            }
+            const ni = NUTRITION_ITEMS.findIndex(p => p.id === ext.id);
+            if (ni !== -1) {
+              NUTRITION_ITEMS[ni] = { ...NUTRITION_ITEMS[ni], ...ext };
+              if (Array.isArray(ext.offers) && ext.offers.length > 0) {
+                const lowest = getLowestOffer(NUTRITION_ITEMS[ni], 'nutrition');
+                if (lowest && lowest.price > 0) NUTRITION_ITEMS[ni].price = lowest.price;
+              }
+              merged++;
+            }
           }
         });
         if (merged > 0) {
           renderAll();
-          if (payload.updatedAt) {
-            showToast(`최신 공공데이터(${payload.updatedAt}) ${merged}건이 반영되었습니다.`, 'green');
-          }
+          if (payload.updatedAt) showToast(`최신 공공데이터(${payload.updatedAt}) ${merged}건이 반영되었습니다.`, 'green');
         }
-      } catch (e) {
-        // Fallback silently to embedded reference dataset
-      }
+      } catch (e) {}
     }
 
     // Optional Coupang Partners affiliate link map loader (data/affiliate_links.json)
@@ -4138,29 +4499,39 @@
         if (!res.ok) return;
         const map = await res.json();
         if (!map || typeof map !== 'object') return;
-
         let applied = 0;
         const applyList = (arr) => {
           arr.forEach(item => {
-            const url = map[item.id];
-            if (typeof url === 'string' && url.trim().startsWith('http')) {
-              item.affiliateUrl = url.trim();
+            const entry = map[item.id];
+            if (typeof entry === 'string' && entry.trim().startsWith('http')) {
+              item.affiliateUrl = entry.trim();
+              item.affiliateLinks = { ...(item.affiliateLinks || {}), coupang: entry.trim() };
               applied++;
+            } else if (entry && typeof entry === 'object') {
+              const cleaned = {};
+              ['coupang', 'naver', 'kurly', 'official', 'ssg'].forEach(k => {
+                if (typeof entry[k] === 'string' && entry[k].trim().startsWith('http')) {
+                  cleaned[k] = entry[k].trim();
+                }
+              });
+              if (Object.keys(cleaned).length > 0) {
+                item.affiliateLinks = { ...(item.affiliateLinks || {}), ...cleaned };
+                if (cleaned.coupang) item.affiliateUrl = cleaned.coupang;
+                applied++;
+              }
             }
           });
         };
         applyList(state.products);
         applyList(HOMEGYM_ITEMS);
         applyList(NUTRITION_ITEMS);
-
         if (applied > 0) {
           if (state.activeService === 'homegym') renderHomeGym();
           else if (state.activeService === 'nutrition') renderNutrition();
+          else if (state.activeService === 'stacks') renderStacks();
           else if (state.activeService === 'grocery') renderResults(getFilteredAndSorted());
         }
-      } catch (e) {
-        // Fallback silently to default Coupang search links
-      }
+      } catch (e) {}
     }
 
     // Boot (safe even if DOMContentLoaded already fired in iframe preview)
