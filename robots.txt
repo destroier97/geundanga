@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://YOUR-DOMAIN.example.com/sitemap.xml
+Sitemap: https://geundanga.netlify.app/sitemap.xml
